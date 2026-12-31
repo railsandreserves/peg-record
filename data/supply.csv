@@ -1,0 +1,144 @@
+date,symbol,chain,contract,supply,block,read_at,method,address_source
+2026-12-06,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,45887648737.70105,26570814,2026-12-06T11:20:02Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-06,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8199074887.057966,478162535,2026-12-06T11:20:02Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-07,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,45731994335.54481,26577998,2026-12-07T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-07,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8155922244.85816,478567569,2026-12-07T11:20:06Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-08,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,45808148075.86076,26585150,2026-12-08T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-08,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8526506059.22033,478972593,2026-12-08T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-09,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46241177179.6072,26592290,2026-12-09T11:20:09Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-09,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8526763517.426832,479377270,2026-12-09T11:20:09Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-10,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46431083425.301636,26599457,2026-12-10T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-10,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8248952409.09696,479780446,2026-12-10T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-11,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46624331583.09475,26606630,2026-12-11T11:20:04Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-11,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8316777125.235,480183257,2026-12-11T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-12,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46643130589.60901,26613814,2026-12-12T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-12,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8496192221.095424,480586205,2026-12-12T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-13,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46645427031.75657,26620997,2026-12-13T11:20:06Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-13,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8466045975.817513,480988782,2026-12-13T11:20:06Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-14,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46620811645.28056,26628173,2026-12-14T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-14,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8304903914.759238,481390291,2026-12-14T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-15,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46808689295.75908,26635362,2026-12-15T11:20:06Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-15,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8009385390.200844,481788475,2026-12-15T11:20:06Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-16,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46337626432.5498,26642544,2026-12-16T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-16,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8074464237.759152,482186166,2026-12-16T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-17,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46626691140.9237,26649718,2026-12-17T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-17,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7783466832.694049,482586514,2026-12-17T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-18,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46426844814.09588,26656895,2026-12-18T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-18,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8055936534.65375,482985149,2026-12-18T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-19,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46681160909.33861,26664069,2026-12-19T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-19,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8197622889.82548,483383084,2026-12-19T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-20,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46814992163.07126,26671249,2026-12-20T11:20:06Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-20,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7957126535.803656,483782587,2026-12-20T11:20:06Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-21,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46773835050.2298,26678416,2026-12-21T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-21,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8030256493.757918,484181853,2026-12-21T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-22,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46438328454.65726,26685598,2026-12-22T11:20:06Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-22,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8137930732.391694,484581051,2026-12-22T11:20:07Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-23,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46300202921.09646,26692751,2026-12-23T11:20:04Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-23,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7979098679.060964,484979796,2026-12-23T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-24,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46199081194.292725,26699896,2026-12-24T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-24,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7970119360.133681,485379332,2026-12-24T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-25,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46820870040.147224,26707038,2026-12-25T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-25,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7783439805.403845,485778216,2026-12-25T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-26,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46806401562.52855,26714187,2026-12-26T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-26,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7996608071.394681,486178020,2026-12-26T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-27,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46983208225.82406,26724947,2026-12-27T23:28:19Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-27,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7705630978.965433,486779964,2026-12-27T23:28:19Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-28,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46922294425.89573,26728479,2026-12-28T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-28,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7845305337.013927,486977340,2026-12-28T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-29,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46666834456.37494,26735634,2026-12-29T11:20:05Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-29,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7965236779.118275,487376155,2026-12-29T11:20:05Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-30,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46846077125.662186,26745673,2026-12-30T21:03:41Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-30,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,8171828335.82696,487937176,2026-12-30T21:03:41Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-31,USDC,ethereum,0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48,46986900687.85828,26749922,2026-12-31T11:20:04Z,eth_call totalSupply(),https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-31,USDC,solana,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,7819258427.445522,488174778,2026-12-31T11:20:04Z,getTokenSupply,https://developers.circle.com/stablecoins/usdc-contract-addresses
+2026-12-06,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1374237629.293112,26570815,2026-12-06T11:20:02Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-07,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1390373145.363833,26577998,2026-12-07T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-08,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1410970680.327785,26585150,2026-12-08T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-09,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1526978040.27535,26592290,2026-12-09T11:20:09Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-10,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1520157865.316133,26599457,2026-12-10T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-11,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1509971345.006901,26606630,2026-12-11T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-12,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1504240422.691773,26613814,2026-12-12T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-13,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1509391928.719837,26620997,2026-12-13T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-14,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1506515809.902514,26628173,2026-12-14T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-15,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1512060007.332116,26635362,2026-12-15T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-16,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1597780768.823242,26642544,2026-12-16T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-17,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1603666893.285047,26649718,2026-12-17T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-18,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1587373714.448328,26656895,2026-12-18T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-19,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1573747830.840381,26664069,2026-12-19T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-20,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1573855740.588199,26671249,2026-12-20T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-21,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1571362652.969106,26678416,2026-12-21T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-22,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1526998187.136238,26685598,2026-12-22T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-23,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1519327256.401511,26692751,2026-12-23T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-24,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1510271217.988772,26699896,2026-12-24T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-25,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1507892276.004546,26707038,2026-12-25T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-26,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1513994480.100816,26714187,2026-12-26T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-27,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1512730708.346319,26724947,2026-12-27T23:28:19Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-28,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1519782237.344086,26728479,2026-12-28T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-29,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1544357250.561773,26735634,2026-12-29T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-30,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1543772448.173495,26745673,2026-12-30T21:03:42Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-31,PYUSD,ethereum,0x6c3ea9036406852006290770BEdFcAbA0e23A0e8,1545063606.527731,26749922,2026-12-31T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/pyusd-contract
+2026-12-06,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,20587856.661728237,26570815,2026-12-06T11:20:02Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-06,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,478162538,2026-12-06T11:20:02Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-07,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,20587856.661728237,26577998,2026-12-07T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-07,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,478567579,2026-12-07T11:20:08Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-08,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,20587856.661728237,26585150,2026-12-08T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-08,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,478972602,2026-12-08T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-09,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,20587856.661728237,26592290,2026-12-09T11:20:11Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-09,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,479377278,2026-12-09T11:20:11Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-10,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26599457,2026-12-10T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-10,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,479780455,2026-12-10T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-11,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26606630,2026-12-11T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-11,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,480183266,2026-12-11T11:20:06Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-12,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26613814,2026-12-12T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-12,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,480586212,2026-12-12T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-13,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26620997,2026-12-13T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-13,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,480988789,2026-12-13T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-14,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26628173,2026-12-14T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-14,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1694980.254202,481390299,2026-12-14T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-15,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26635362,2026-12-15T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-15,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,481788484,2026-12-15T11:20:08Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-16,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26642544,2026-12-16T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-16,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,482186173,2026-12-16T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-17,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26649718,2026-12-17T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-17,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,482586523,2026-12-17T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-18,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26656895,2026-12-18T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-18,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,482985158,2026-12-18T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-19,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26664069,2026-12-19T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-19,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,483383092,2026-12-19T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-20,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26671249,2026-12-20T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-20,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,483782596,2026-12-20T11:20:08Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-21,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26678416,2026-12-21T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-21,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,484181862,2026-12-21T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-22,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26685598,2026-12-22T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-22,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,484581058,2026-12-22T11:20:08Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-23,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26692751,2026-12-23T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-23,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,484979806,2026-12-23T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-24,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26699896,2026-12-24T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-24,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,485379341,2026-12-24T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-25,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26707038,2026-12-25T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-25,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,485778224,2026-12-25T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-26,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26714187,2026-12-26T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-26,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,486178044,2026-12-26T11:20:11Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-27,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26724947,2026-12-27T23:28:19Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-27,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,486779966,2026-12-27T23:28:19Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-28,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26728479,2026-12-28T11:20:07Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-28,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,486977347,2026-12-28T11:20:07Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-29,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26735634,2026-12-29T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-29,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,487376159,2026-12-29T11:20:06Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-30,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26745673,2026-12-30T21:03:42Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-30,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,487937179,2026-12-30T21:03:42Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-31,USDP,ethereum,0x8e870d67f660d95d5be530380d0ec0bd388289e1,19119143.111728236,26749922,2026-12-31T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/usdp-contracts
+2026-12-31,USDP,solana,HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM,1162972.744202,488174780,2026-12-31T11:20:05Z,getTokenSupply,https://github.com/paxosglobal/usdp-contracts
+2026-12-06,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,366322940.260688,26570815,2026-12-06T11:20:03Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-07,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,352289601.179366,26577998,2026-12-07T11:20:09Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-08,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,372505679.031908,26585150,2026-12-08T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-09,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,367357346.595883,26592290,2026-12-09T11:20:12Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-10,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,360496216.418346,26599457,2026-12-10T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-24,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,531212303.588217,26699896,2026-12-24T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-25,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,503283928.096112,26707038,2026-12-25T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-26,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,501992977.632397,26714187,2026-12-26T11:20:12Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-27,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,497178057.206385,26724947,2026-12-27T23:28:19Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-28,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,484971022.52539,26728479,2026-12-28T11:20:08Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-29,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,472626139.618114,26735634,2026-12-29T11:20:06Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-30,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,482241416.358431,26745673,2026-12-30T21:03:43Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract
+2026-12-31,USDG,ethereum,0xe343167631d89B6Ffc58B88d6b7fB0228795491D,474281132.398129,26749922,2026-12-31T11:20:05Z,eth_call totalSupply(),https://github.com/paxosglobal/usdg-contract

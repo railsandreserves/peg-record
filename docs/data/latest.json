@@ -1,0 +1,3294 @@
+{
+ "schema": "peg-record/1",
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Source: Peg Record, https://railsandreserves.github.io/peg-record/, CC BY 4.0"
+ },
+ "as_of": "2026-12-31",
+ "generated_at": "2026-12-31T11:20:05Z",
+ "limits": "“Not found” is not “not permitted”. It means only that the name was not on these OCC lists when they were read. Other federal regulators, the states, national banks that are not trust banks, and the law's separate route for foreign issuers are not read here. Stablecoins are not backed, guaranteed or insured by the US government, and a row here does not say otherwise.",
+ "unread": [],
+ "read_later": [
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26"
+ ],
+ "status": {
+  "applicants": 7,
+  "approved": 0,
+  "approved_names": [],
+  "note": null,
+  "occ_statement": "The OCC is now accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act. Applications and waiver requests must be submitted electronically to the GENIUSActLicenseRegister mailbox. Please send an email to this mailbox to request a secure link to transmit sensitive information to the OCC via an encrypted email.",
+  "occ_list_of_permitted_issuers": null,
+  "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+  "source_retrieved_at": "2026-12-31T11:20:03Z",
+  "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+ },
+ "applications": [
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Robinhood National Trust Bank",
+   "date_received": "2026-12-09",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-17",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/robinhood-national-trust-bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "OKX Trust Bank, N.A.",
+   "date_received": "2026-12-01",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/okx-trust-bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "MoonPay National Trust Bank",
+   "date_received": "2026-11-18",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/moonpay-national-trust-bank-combined-cv-pa.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Fireblocks Financial Services, N.A.",
+   "date_received": "2026-11-03",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Galaxy National Bank",
+   "date_received": "2026-10-26",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/galaxy-national-bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Ramp National Trust Bank",
+   "date_received": "2026-10-19",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/ramp-national-trust-bank-ny.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Rain National Trust Bank",
+   "date_received": "2026-10-05",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/rain-national-trust-bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Modern Treasury National Trust Bank",
+   "date_received": "2026-10-01",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/modern-treasury-national-trust-bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Gurufin National Trust Bank",
+   "date_received": "2026-09-30",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/gurufin-national-trust-bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Builders Bank & Trust, N.A.",
+   "date_received": "2026-09-04",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/builders-bank-trust.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "zerohash national trust bank",
+   "date_received": "2026-08-19",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/zerohash-national-trust%20bank.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Dakota National Trust Bank",
+   "date_received": "2026-07-28",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/dakota-national-trust.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "The First National Bank in Cooper",
+   "date_received": "2026-07-08",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "CBW Bank",
+   "date_received": "2026-06-26",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-14",
+   "on_the_table_now": "no",
+   "left_the_table_on": "2026-12-15",
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-14T11:20:02Z",
+   "source_sha256": "540e33b664ae3dfdf1844956e9f9d582052d7012fee3da3ac36fe92727020cca"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Payward National Trust Company",
+   "date_received": "2026-05-08",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-14",
+   "on_the_table_now": "no",
+   "left_the_table_on": "2026-12-15",
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/payward-national-trust-company.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-14T11:20:02Z",
+   "source_sha256": "540e33b664ae3dfdf1844956e9f9d582052d7012fee3da3ac36fe92727020cca"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Lorum National Trust Bank, N.A.",
+   "date_received": "2026-03-31",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/lorum-national-trust.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "EDX Trust, N.A.",
+   "date_received": "2026-03-26",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-06",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/edx-trust.pdf",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-31T11:20:02Z",
+   "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Fidelity Digital Assets, National Association",
+   "date_received": "2026-12-28",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "MoonPay USA LLC",
+   "date_received": "2026-12-23",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "SoFi Bank, National Association",
+   "date_received": "2026-12-22",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Paxos Trust Company, NA",
+   "date_received": "2026-12-22",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Brale Inc.",
+   "date_received": "2026-12-21",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Anzens, Inc.",
+   "date_received": "2026-12-18",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-19",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC payment stablecoin applications",
+   "applicant": "1MONEY USA, INC.",
+   "date_received": "2026-12-16",
+   "type": "License",
+   "status": "Pending",
+   "first_seen_on": "2026-12-19",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Fidelity Digital Assets, National Association",
+   "date_received": "2026-12-28",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "MoonPay USA LLC",
+   "date_received": "2026-12-23",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "SoFi Stablecoins LLC",
+   "date_received": "2026-12-22",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Paxos Trust Company, NA",
+   "date_received": "2026-12-22",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Brale Inc.",
+   "date_received": "2026-12-21",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-30",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Anzens, Inc.",
+   "date_received": "2026-12-18",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-19",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "1MONEY USA, INC.",
+   "date_received": "2026-12-16",
+   "type": null,
+   "status": "Pending",
+   "first_seen_on": "2026-12-19",
+   "last_seen_on": "2026-12-31",
+   "on_the_table_now": "yes",
+   "left_the_table_on": null,
+   "application_pdf": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  }
+ ],
+ "status_changes": [
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "OKX Trust Bank, N.A.",
+   "date_received": "2026-12-01",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "MoonPay National Trust Bank",
+   "date_received": "2026-11-18",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Fireblocks Financial Services, N.A.",
+   "date_received": "2026-11-03",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Galaxy National Bank",
+   "date_received": "2026-10-26",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Ramp National Trust Bank",
+   "date_received": "2026-10-19",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Gurufin National Trust Bank",
+   "date_received": "2026-09-30",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Rain National Trust Bank",
+   "date_received": "2026-10-05",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Modern Treasury National Trust Bank",
+   "date_received": "2026-10-01",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "zerohash national trust bank",
+   "date_received": "2026-08-19",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Dakota National Trust Bank",
+   "date_received": "2026-07-28",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "The First National Bank in Cooper",
+   "date_received": "2026-07-08",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "CBW Bank",
+   "date_received": "2026-06-26",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Builders Bank & Trust, N.A.",
+   "date_received": "2026-09-04",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Payward National Trust Company",
+   "date_received": "2026-05-08",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Lorum National Trust Bank, N.A.",
+   "date_received": "2026-03-31",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-06",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "EDX Trust, N.A.",
+   "date_received": "2026-03-26",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-06T02:19:12Z",
+   "source_sha256": "fdfb7877740314885d8fcbaabda6ee507046bdf307901ef8152992ba0a01a0ff"
+  },
+  {
+   "seen_on": "2026-12-15",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "CBW Bank",
+   "date_received": "2026-06-26",
+   "status_before": "Pending",
+   "status": "No longer on the table",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-15T11:20:02Z",
+   "source_sha256": "8562e3a051fee78f4acf012bdca1a8d6b9884b6fe11b52fbb3fdc217a3d73645"
+  },
+  {
+   "seen_on": "2026-12-15",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Payward National Trust Company",
+   "date_received": "2026-05-08",
+   "status_before": "Pending",
+   "status": "No longer on the table",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-15T11:20:02Z",
+   "source_sha256": "8562e3a051fee78f4acf012bdca1a8d6b9884b6fe11b52fbb3fdc217a3d73645"
+  },
+  {
+   "seen_on": "2026-12-17",
+   "table": "OCC pending digital-asset licensing applications",
+   "applicant": "Robinhood National Trust Bank",
+   "date_received": "2026-12-09",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-17T11:20:01Z",
+   "source_sha256": "b4193da8c4aa89ec2bdb6cfd06b3990481b1707abcae9983afe92ba63307d7e3"
+  },
+  {
+   "seen_on": "2026-12-19",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Anzens, Inc.",
+   "date_received": "2026-12-18",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-19T11:20:03Z",
+   "source_sha256": "fde882422910b7be1a7e947e22cd45403d5215aec20498a80c71d22c508b0f1f"
+  },
+  {
+   "seen_on": "2026-12-19",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "1MONEY USA, INC.",
+   "date_received": "2026-12-16",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-19T11:20:03Z",
+   "source_sha256": "fde882422910b7be1a7e947e22cd45403d5215aec20498a80c71d22c508b0f1f"
+  },
+  {
+   "seen_on": "2026-12-19",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Anzens, Inc.",
+   "date_received": "2026-12-18",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-19T11:20:03Z",
+   "source_sha256": "fde882422910b7be1a7e947e22cd45403d5215aec20498a80c71d22c508b0f1f"
+  },
+  {
+   "seen_on": "2026-12-19",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "1MONEY USA, INC.",
+   "date_received": "2026-12-16",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-19T11:20:03Z",
+   "source_sha256": "fde882422910b7be1a7e947e22cd45403d5215aec20498a80c71d22c508b0f1f"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "SoFi Bank, National Association",
+   "date_received": "2026-12-22",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "MoonPay USA LLC",
+   "date_received": "2026-12-23",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Fidelity Digital Assets, National Association",
+   "date_received": "2026-12-28",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Brale Inc.",
+   "date_received": "2026-12-21",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC payment stablecoin applications",
+   "applicant": "Paxos Trust Company, NA",
+   "date_received": "2026-12-22",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "SoFi Stablecoins LLC",
+   "date_received": "2026-12-22",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "MoonPay USA LLC",
+   "date_received": "2026-12-23",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Fidelity Digital Assets, National Association",
+   "date_received": "2026-12-28",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Brale Inc.",
+   "date_received": "2026-12-21",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "seen_on": "2026-12-30",
+   "table": "OCC GENIUS Act waiver requests",
+   "applicant": "Paxos Trust Company, NA",
+   "date_received": "2026-12-22",
+   "status_before": null,
+   "status": "Pending",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-06",
+   "kind": "baseline",
+   "text": "First snapshot. Changes are recorded from this date.",
+   "link": null,
+   "corrected_on": null,
+   "source_url": null,
+   "source_retrieved_at": null,
+   "source_sha256": null
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "federal_register",
+   "text": "New in the Federal Register (Notice, National Credit Union Administration): Privacy Act of 1974; System of Records. Effective 2027-01-08. Comments close 2027-01-08.",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
+   "corrected_on": null,
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=100&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-09T11:20:08Z",
+   "source_sha256": "1f17e494f82e989b451ea67ba59c09c7076a3ba0da9a2f3153e7bdee21df91f9"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "occ_trust_bank_added",
+   "text": "Added to the OCC's list of active national trust banks: Coinbase National Trust Company (charter no. 25390, New York, NY).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-10T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "occ_trust_bank_renamed",
+   "text": "OCC trust bank charter no. 24944 changed name: Brown Brothers Harriman Trust Co. of Delaware, NA is now Brown Brothers Harriman Trust Co of Delaware, NA.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-10T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "occ_trust_bank_renamed",
+   "text": "OCC trust bank charter no. 25361 changed name: First National Digital Currency Bank, National Association is now First National Digital Currency Bank, NA.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-10T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "federal_register",
+   "text": "New in the Federal Register (Notice, Federal Deposit Insurance Corporation): Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers. Comments close 2027-01-13.",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "corrected_on": null,
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=100&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-12T11:20:03Z",
+   "source_sha256": "f5adb9f3f6d27bc9e04a110210f8e4f826dba403ac8d42fd8a34b25bacb489aa"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "federal_register",
+   "text": "New in the Federal Register (Rule, Federal Deposit Insurance Corporation): Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions. Effective 2027-01-18.",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "corrected_on": null,
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=100&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-12T11:20:03Z",
+   "source_sha256": "f5adb9f3f6d27bc9e04a110210f8e4f826dba403ac8d42fd8a34b25bacb489aa"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "occ_genius_statement",
+   "text": "The OCC changed its statement on GENIUS Act applications. It now reads: \"The OCC is now accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act. Applications and waiver requests must be submitted electronically to the GENIUSActLicenseRegister mailbox. Please send an email to this mailbox to request a secure link to transmit sensitive information to the OCC via an encrypted email. Request Secure Link Request Secure Link Note: The OCC plans to provide alternate means to submit applications in the future and will update this website with those filing instructions when available. Questions about the licensing process? Email GENIUSActLicenseRegister The OCC understands that current stablecoin issuers operating in the United States are likely to request a waiver from certain requirements of the GENIUS Act. The OCC expects such applicants to submit their applications and waiver requests as soon as possible. Doing so will help ensure that the OCC has sufficient time to review and act on waiver requests by January 18, 2027, the effective date of the GENIUS Act. In that light, we are providing potential applicants with an example waiver request that can be used to prepare an applicant-specific waiver request. For the avoidance of doubt, the example waiver request below is not a required template or form. Further, while the duration of a requested waiver must be explicitly addressed by the applicant-specific waiver request, the example waiver request below contains the OCC’s general expectation that any waiver will expire upon application approval or 90 calendar days after an application is denied or returned. Finally, the certifications in the example waiver request below mirror the proposed certifications required for the application form itself. Expand All Collapse All View Example Waiver Request Show Example Request (DOC) Example Request (DOC) Subject: Request for Limited Waiver of Section 3(a) of the GENIUS Act [Applicant] respectfully requests that the Office of the Comptroller of the Currency (OCC) grant a temporary, limited waiver of section 3(a) of the GENIUS Act solely to permit [Applicant/Insured Depository Institution Subsidiary] to continue issuing [full legal name(s) of payment stablecoin(s) and ticker(s)] in the United States while the Applicant’s application under 12 CFR § 15.30 (GENIUS Act Application) remains pending. The Applicant requests that the waiver remain effective throughout the OCC’s review of the GENIUS Act Application until either (1) the GENIUS Act Application is approved or (2) 90 days after the GENIUS Act Application is denied or returned without a decision. [Applicant legal name] requests relief only from the requirement in section 3(a) of the GENIUS Act, and only to the extent necessary to permit the [Applicant/Insured Depository Institution Subsidiary] to continue issuing the identified payment stablecoin(s) during the requested waiver period. This request seeks no waiver of any other provision of the GENIUS Act, 12 CFR part 15, or other applicable law. Absent a temporary waiver of section 3(a), [Applicant/Insured Depository Institution Subsidiary] would experience the following specific operational disruption: [Concise, fact-specific explanation—e.g., forced cessation of issuance/redemption operations; disruption to existing users or counterparties; inability to complete an orderly transition; contractual, technological, or settlement consequences.] [Applicant legal name] requests no broader relief because a waiver limited to section 3(a) fully addresses the identified transition issue. The requested duration of the waiver is the minimum period reasonably necessary to [complete identified implementation steps / obtain disposition of the application / accomplish an orderly transition] . The requested limited waiver is in the public interest because: It avoids unnecessary disruption to existing payment-stablecoin users, redemption channels, counterparties, and market operations while the OCC considers the GENIUS Act Application. The request is confined to section 3(a), the identified stablecoin(s), and a short, defined period. The [Applicant/Insured Depository Institution Subsidiary] will remain subject to, and will comply with, all requirements not expressly waived. The waiver supports an orderly, transparent transition while preserving the OCC’s ability to supervise the Applicant and decide the GENIUS Act Application. [Additional applicant-specific public-interest facts.] Alternatively or additionally, extraordinary circumstances justify the waiver because: [Unusual, time-sensitive, or unavoidable circumstances that make a temporary waiver necessary. State concrete facts, dates, affected parties, and why compliance by January 18, 2027 is not reasonably practicable.] CERTIFICATION I certify that the applicant’s board of directors, shareholders or a designated official has authorized submission of this waiver request. I certify that the information contained in this request has been examined carefully and is true, correct, complete and current as of the date of this submission. Additionally, I agree to notify the OCC if the facts described in the request materially change prior to receiving a decision. I acknowledge that any misrepresentation or omission of a material fact with respect to this request, any attachments to it, and any other documents or information provided in connection with this request may be grounds for denial of the request or nullification, revocation or rescission of its approval, and may subject the undersigned to legal penalties. I acknowledge that the approval of this request is in the discretion of the OCC. The activities and communications by OCC employees in connection with the request, including approval if granted, do not constitute a contract, express or implied, or any other obligation binding upon the OCC, the United States, any agency or entity of the United States, or any officer or employee of the United States, and do not affect the ability of the OCC to exercise its supervisory, regulatory and examination authorities under applicable law and regulations. I further acknowledge that the foregoing may not be waived or modified by any employee or agent of the OCC or the United States. [Name] [Title] [Applicant] [Email] | [Telephone] GENIUS Act Licensing Manual GENIUS Act Licensing Manual Application documents Application Documents Assessment Fees The OCC’s operations are funded primarily by assessments and other fees paid by banks. This revenue provides the agency with the resources to fulfill its important mission of safeguarding the federal banking system. Upon the effective date of the GENIUS Act on January 18, 2027, the OCC’s notice of Calendar Year 2027 Fees and Assessments Structure will also apply to any permitted payment stablecoin issuers that are subject to OCC supervision. The assessment rates for permitted payment stablecoin issuers are the same rates the OCC published on December 1, 2026, with a 35% discount applied to the assessment of stablecoin reserve assets. The OCC will begin applying the GENIUS Act-related assessment provisions with the September 30, 2027, assessment collection.\"",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": "2026-12-27",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-15T11:20:03Z",
+   "source_sha256": "3b64eb97e87dd3c5673878595609b8856525a65cef8a05a516139ac5149bc9ec"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "occ_application_removed",
+   "text": "Payward National Trust Company is no longer on the OCC's pending digital-asset applications table (received 2026-05-08). The table does not say why: a decision or a withdrawal.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-15T11:20:02Z",
+   "source_sha256": "8562e3a051fee78f4acf012bdca1a8d6b9884b6fe11b52fbb3fdc217a3d73645"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "occ_application_removed",
+   "text": "CBW Bank is no longer on the OCC's pending digital-asset applications table (received 2026-06-26). The table does not say why: a decision or a withdrawal.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-15T11:20:02Z",
+   "source_sha256": "8562e3a051fee78f4acf012bdca1a8d6b9884b6fe11b52fbb3fdc217a3d73645"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "occ_application_added",
+   "text": "New pending digital-asset application at the OCC: Robinhood National Trust Bank (received 2026-12-09).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
+   "source_retrieved_at": "2026-12-17T11:20:01Z",
+   "source_sha256": "b4193da8c4aa89ec2bdb6cfd06b3990481b1707abcae9983afe92ba63307d7e3"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "occ_genius_statement",
+   "text": "The OCC changed its statement on GENIUS Act applications. It now reads: \"The OCC is now accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act. Applications and waiver requests must be submitted electronically to the GENIUSActLicenseRegister mailbox. Please send an email to this mailbox to request a secure link to transmit sensitive information to the OCC via an encrypted email. Request Secure Link Request Secure Link Note: The OCC plans to provide alternate means to submit applications in the future and will update this website with those filing instructions when available. Questions about the licensing process? Email GENIUSActLicenseRegister The OCC understands that current stablecoin issuers operating in the United States are likely to request a waiver from certain requirements of the GENIUS Act. The OCC expects such applicants to submit their applications and waiver requests as soon as possible. Doing so will help ensure that the OCC has sufficient time to review and act on waiver requests by January 18, 2027, the effective date of the GENIUS Act. In that light, we are providing potential applicants with an example waiver request that can be used to prepare an applicant-specific waiver request. For the avoidance of doubt, the example waiver request below is not a required template or form. Further, while the duration of a requested waiver must be explicitly addressed by the applicant-specific waiver request, the example waiver request below contains the OCC’s general expectation that any waiver will expire upon application approval or 90 calendar days after an application is denied or returned. Finally, the certifications in the example waiver request below mirror the proposed certifications required for the application form itself. Expand All Collapse All View Example Waiver Request Show Example Request (DOC) Example Request (DOC) Subject: Request for Limited Waiver of Section 3(a) of the GENIUS Act [Applicant] respectfully requests that the Office of the Comptroller of the Currency (OCC) grant a temporary, limited waiver of section 3(a) of the GENIUS Act solely to permit [Applicant/Insured Depository Institution Subsidiary] to continue issuing [full legal name(s) of payment stablecoin(s) and ticker(s)] in the United States while the Applicant’s application under 12 CFR § 15.30 (GENIUS Act Application) remains pending. The Applicant requests that the waiver remain effective throughout the OCC’s review of the GENIUS Act Application until either (1) the GENIUS Act Application is approved or (2) 90 days after the GENIUS Act Application is denied or returned without a decision. [Applicant legal name] requests relief only from the requirement in section 3(a) of the GENIUS Act, and only to the extent necessary to permit the [Applicant/Insured Depository Institution Subsidiary] to continue issuing the identified payment stablecoin(s) during the requested waiver period. This request seeks no waiver of any other provision of the GENIUS Act, 12 CFR part 15, or other applicable law. Absent a temporary waiver of section 3(a), [Applicant/Insured Depository Institution Subsidiary] would experience the following specific operational disruption: [Concise, fact-specific explanation—e.g., forced cessation of issuance/redemption operations; disruption to existing users or counterparties; inability to complete an orderly transition; contractual, technological, or settlement consequences.] [Applicant legal name] requests no broader relief because a waiver limited to section 3(a) fully addresses the identified transition issue. The requested duration of the waiver is the minimum period reasonably necessary to [complete identified implementation steps / obtain disposition of the application / accomplish an orderly transition] . The requested limited waiver is in the public interest because: It avoids unnecessary disruption to existing payment-stablecoin users, redemption channels, counterparties, and market operations while the OCC considers the GENIUS Act Application. The request is confined to section 3(a), the identified stablecoin(s), and a short, defined period. The [Applicant/Insured Depository Institution Subsidiary] will remain subject to, and will comply with, all requirements not expressly waived. The waiver supports an orderly, transparent transition while preserving the OCC’s ability to supervise the Applicant and decide the GENIUS Act Application. [Additional applicant-specific public-interest facts.] Alternatively or additionally, extraordinary circumstances justify the waiver because: [Unusual, time-sensitive, or unavoidable circumstances that make a temporary waiver necessary. State concrete facts, dates, affected parties, and why compliance by January 18, 2027 is not reasonably practicable.] CERTIFICATION I certify that the applicant’s board of directors, shareholders or a designated official has authorized submission of this waiver request. I certify that the information contained in this request has been examined carefully and is true, correct, complete and current as of the date of this submission. Additionally, I agree to notify the OCC if the facts described in the request materially change prior to receiving a decision. I acknowledge that any misrepresentation or omission of a material fact with respect to this request, any attachments to it, and any other documents or information provided in connection with this request may be grounds for denial of the request or nullification, revocation or rescission of its approval, and may subject the undersigned to legal penalties. I acknowledge that the approval of this request is in the discretion of the OCC. The activities and communications by OCC employees in connection with the request, including approval if granted, do not constitute a contract, express or implied, or any other obligation binding upon the OCC, the United States, any agency or entity of the United States, or any officer or employee of the United States, and do not affect the ability of the OCC to exercise its supervisory, regulatory and examination authorities under applicable law and regulations. I further acknowledge that the foregoing may not be waived or modified by any employee or agent of the OCC or the United States. [Name] [Title] [Applicant] [Email] | [Telephone] GENIUS Act Licensing Manual GENIUS Act Licensing Manual Application Documents Permitted Payment Stablecoin Issuers Foreign Payment Stablecoin Issuers Payment Stablecoin Issuer Waiver Requests The following payment stablecoin issuers have requested a waiver from certain requirements of the GENIUS Act. Waiver Requests and Status Date Received Applicant Status ℹ Pending - Request remains under OCC review. Approved - Request approved by the OCC. Approval Expired - Waiver approval has expired. 12/18/2026 Anzens, Inc. Pending 12/16/2026 1MONEY USA, INC. Pending Payment Stablecoin Issuer Applications This table lists pending applications to the OCC for licenses to payment stablecoin issuers and registrations for foreign payment stablecoin issuers. For additional application details, search by applicant name in the OCC’s Corporate Applications Search (CAS) tool. The table will be updated to add applications related to payment stablecoin issuers that are received. Request Public Portion of Applications Include the OCC Control number, available in ( CAS ) Payment Stablecoin Applications and Approvals Date Received Applicant Application Type Status ℹ Pending - Application remains under OCC review. Returned - Application has been returned without decision per 12 CFR 15.30(b)(3)(vi). Withdrawn - Applicant withdrew the filing. Approved - Application approved by the OCC. Deemed Approved - The definition you have works. Denied - Application denied by the OCC. Deleted - Application was deleted because it was submitted by mistake. 12/18/2026 Anzens, Inc. License Pending 12/16/2026 1MONEY USA, INC. License Pending Assessment Fees The OCC’s operations are funded primarily by assessments and other fees paid by banks. This revenue provides the agency with the resources to fulfill its important mission of safeguarding the federal banking system. Upon the effective date of the GENIUS Act on January 18, 2027, the OCC’s notice of Calendar Year 2027 Fees and Assessments Structure will also apply to any permitted payment stablecoin issuers that are subject to OCC supervision. The assessment rates for permitted payment stablecoin issuers are the same rates the OCC published on December 1, 2026, with a 35% discount applied to the assessment of stablecoin reserve assets. The OCC will begin applying the GENIUS Act-related assessment provisions with the September 30, 2027, assessment collection.\"",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": "2026-12-27",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-19T11:20:03Z",
+   "source_sha256": "fde882422910b7be1a7e947e22cd45403d5215aec20498a80c71d22c508b0f1f"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "occ_genius_statement",
+   "text": "The OCC changed its statement on GENIUS Act applications. It now reads: \"The OCC is now accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act. Applications and waiver requests must be submitted electronically to the GENIUSActLicenseRegister mailbox. Please send an email to this mailbox to request a secure link to transmit sensitive information to the OCC via an encrypted email. Request Secure Link Request Secure Link Note: The OCC plans to provide alternate means to submit applications in the future and will update this website with those filing instructions when available. Questions about the licensing process? Email GENIUSActLicenseRegister The OCC understands that current stablecoin issuers operating in the United States are likely to request a waiver from certain requirements of the GENIUS Act. The OCC expects such applicants to submit their applications and waiver requests as soon as possible. Doing so will help ensure that the OCC has sufficient time to review and act on waiver requests by January 18, 2027, the effective date of the GENIUS Act. In that light, we are providing potential applicants with an example waiver request that can be used to prepare an applicant-specific waiver request. For the avoidance of doubt, the example waiver request below is not a required template or form. Further, while the duration of a requested waiver must be explicitly addressed by the applicant-specific waiver request, the example waiver request below contains the OCC’s general expectation that any waiver will expire upon application approval or 90 calendar days after an application is denied or returned. Finally, the certifications in the example waiver request below mirror the proposed certifications required for the application form itself. Expand All Collapse All View Example Waiver Request Show Example Request (DOC) Example Request (DOC) Subject: Request for Limited Waiver of Section 3(a) of the GENIUS Act [Applicant] respectfully requests that the Office of the Comptroller of the Currency (OCC) grant a temporary, limited waiver of section 3(a) of the GENIUS Act solely to permit [Applicant/Insured Depository Institution Subsidiary] to continue issuing [full legal name(s) of payment stablecoin(s) and ticker(s)] in the United States while the Applicant’s application under 12 CFR § 15.30 (GENIUS Act Application) remains pending. The Applicant requests that the waiver remain effective throughout the OCC’s review of the GENIUS Act Application until either (1) the GENIUS Act Application is approved or (2) 90 days after the GENIUS Act Application is denied or returned without a decision. [Applicant legal name] requests relief only from the requirement in section 3(a) of the GENIUS Act, and only to the extent necessary to permit the [Applicant/Insured Depository Institution Subsidiary] to continue issuing the identified payment stablecoin(s) during the requested waiver period. This request seeks no waiver of any other provision of the GENIUS Act, 12 CFR part 15, or other applicable law. Absent a temporary waiver of section 3(a), [Applicant/Insured Depository Institution Subsidiary] would experience the following specific operational disruption: [Concise, fact-specific explanation—e.g., forced cessation of issuance/redemption operations; disruption to existing users or counterparties; inability to complete an orderly transition; contractual, technological, or settlement consequences.] [Applicant legal name] requests no broader relief because a waiver limited to section 3(a) fully addresses the identified transition issue. The requested duration of the waiver is the minimum period reasonably necessary to [complete identified implementation steps / obtain disposition of the application / accomplish an orderly transition] . The requested limited waiver is in the public interest because: It avoids unnecessary disruption to existing payment-stablecoin users, redemption channels, counterparties, and market operations while the OCC considers the GENIUS Act Application. The request is confined to section 3(a), the identified stablecoin(s), and a short, defined period. The [Applicant/Insured Depository Institution Subsidiary] will remain subject to, and will comply with, all requirements not expressly waived. The waiver supports an orderly, transparent transition while preserving the OCC’s ability to supervise the Applicant and decide the GENIUS Act Application. [Additional applicant-specific public-interest facts.] Alternatively or additionally, extraordinary circumstances justify the waiver because: [Unusual, time-sensitive, or unavoidable circumstances that make a temporary waiver necessary. State concrete facts, dates, affected parties, and why compliance by January 18, 2027 is not reasonably practicable.] CERTIFICATION I certify that the applicant’s board of directors, shareholders or a designated official has authorized submission of this waiver request. I certify that the information contained in this request has been examined carefully and is true, correct, complete and current as of the date of this submission. Additionally, I agree to notify the OCC if the facts described in the request materially change prior to receiving a decision. I acknowledge that any misrepresentation or omission of a material fact with respect to this request, any attachments to it, and any other documents or information provided in connection with this request may be grounds for denial of the request or nullification, revocation or rescission of its approval, and may subject the undersigned to legal penalties. I acknowledge that the approval of this request is in the discretion of the OCC. The activities and communications by OCC employees in connection with the request, including approval if granted, do not constitute a contract, express or implied, or any other obligation binding upon the OCC, the United States, any agency or entity of the United States, or any officer or employee of the United States, and do not affect the ability of the OCC to exercise its supervisory, regulatory and examination authorities under applicable law and regulations. I further acknowledge that the foregoing may not be waived or modified by any employee or agent of the OCC or the United States. [Name] [Title] [Applicant] [Email] | [Telephone] GENIUS Act Licensing Manual GENIUS Act Licensing Manual Application Documents Permitted Payment Stablecoin Issuers Foreign Payment Stablecoin Issuers Payment Stablecoin Issuer Waiver Requests The following payment stablecoin issuers have requested a waiver from certain requirements of the GENIUS Act. Waiver Requests and Status Date Received Applicant Status ℹ Pending - Request remains under OCC review. Approved - Request approved by the OCC. Approval Expired - Waiver approval has expired. 12/18/2026 Anzens, Inc. Pending 12/16/2026 1MONEY USA, INC. Pending Payment Stablecoin Issuer Applications This table lists pending applications to the OCC for licenses to payment stablecoin issuers and registrations for foreign payment stablecoin issuers. For additional application details, search by applicant name in the OCC’s Corporate Applications Search (CAS) tool. The table will be updated to add applications related to payment stablecoin issuers that are received. Request Public Portion of Applications Include the OCC Control number, available in ( CAS ) Payment Stablecoin Applications and Approvals Date Received Applicant Application Type Status ℹ Pending - Application remains under OCC review. Returned - Application has been returned without decision per 12 CFR 15.30(b)(3)(vi). Withdrawn - Applicant withdrew the filing. Approved - Application approved by the OCC. Deemed Approved - The OCC must render a decision within 120 days of receipt of a substantially complete application. If not, the application is deemed approved, unless the OCC denies the application. Denied - Application denied by the OCC. Deleted - Application was deleted because it was submitted by mistake. 12/18/2026 Anzens, Inc. License Pending 12/16/2026 1MONEY USA, INC. License Pending Assessment Fees The OCC’s operations are funded primarily by assessments and other fees paid by banks. This revenue provides the agency with the resources to fulfill its important mission of safeguarding the federal banking system. Upon the effective date of the GENIUS Act on January 18, 2027, the OCC’s notice of Calendar Year 2027 Fees and Assessments Structure will also apply to any permitted payment stablecoin issuers that are subject to OCC supervision. The assessment rates for permitted payment stablecoin issuers are the same rates the OCC published on December 1, 2026, with a 35% discount applied to the assessment of stablecoin reserve assets. The OCC will begin applying the GENIUS Act-related assessment provisions with the September 30, 2027, assessment collection.\"",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": "2026-12-27",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-22T11:20:04Z",
+   "source_sha256": "3cd58bee332008fc6ba0d6d67f2be64db9eaf398aac45ee1c531573e4e5c54ac"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "occ_official_list",
+   "text": "The OCC's page now links to a list of permitted payment stablecoin issuers.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": "2026-12-27",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-23T11:20:02Z",
+   "source_sha256": "22a124b7d110d64e7a7723bf3ac96dedf8a4e375707bed0daa2da89acc1698d6"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "correction",
+   "text": "Correction to the entry of 2026-12-23: the OCC had not published a list of permitted payment stablecoin issuers. The link we recorded was OCC Bulletin 2026-52, which publishes reporting forms. Our reading rule was too loose; it now accepts only a link named as the list itself.",
+   "link": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-52.html",
+   "corrected_on": null,
+   "source_url": null,
+   "source_retrieved_at": null,
+   "source_sha256": null
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "correction",
+   "text": "Correction to the entries of 2026-12-15, 2026-12-19 and 2026-12-22 about the OCC's statement on GENIUS Act applications. The change of 2026-12-15 was real, but we quoted most of the page section instead of the statement. The statement did not change on 2026-12-19 or 2026-12-22: on the first date the OCC added its tables of applications and waiver requests, and on the second it reworded the note that explains \"Deemed Approved\". Our reading rule took in too much of the page; it now reads only the opening paragraphs.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": null,
+   "source_retrieved_at": null,
+   "source_sha256": null
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "correction",
+   "text": "Correction to the entries of 2026-12-10 about First National Digital Currency Bank: the bank did not leave the OCC's list of active national trust banks and join it again. The OCC shortened \"National Association\" to \"NA\" in its name, as the entry about charter no. 25361 says. Our comparison matched banks by name; it now also uses the charter number.",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "corrected_on": null,
+   "source_url": null,
+   "source_retrieved_at": null,
+   "source_sha256": null
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "issuer_applications_first_read",
+   "text": "First reading of the OCC's table of payment stablecoin applications: Anzens, Inc. (received 2026-12-18, pending); 1MONEY USA, INC. (received 2026-12-16, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-27T11:20:03Z",
+   "source_sha256": "22a124b7d110d64e7a7723bf3ac96dedf8a4e375707bed0daa2da89acc1698d6"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "issuer_waivers_first_read",
+   "text": "First reading of the OCC's table of GENIUS Act waiver requests: Anzens, Inc. (received 2026-12-18, pending); 1MONEY USA, INC. (received 2026-12-16, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-27T11:20:03Z",
+   "source_sha256": "22a124b7d110d64e7a7723bf3ac96dedf8a4e375707bed0daa2da89acc1698d6"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_application_added",
+   "text": "New payment stablecoin application at the OCC: Brale Inc. (received 2026-12-21, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_application_added",
+   "text": "New payment stablecoin application at the OCC: Fidelity Digital Assets, National Association (received 2026-12-28, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_application_added",
+   "text": "New payment stablecoin application at the OCC: MoonPay USA LLC (received 2026-12-23, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_application_added",
+   "text": "New payment stablecoin application at the OCC: Paxos Trust Company, NA (received 2026-12-22, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_application_added",
+   "text": "New payment stablecoin application at the OCC: SoFi Bank, National Association (received 2026-12-22, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_waiver_added",
+   "text": "New GENIUS Act waiver request at the OCC: Brale Inc. (received 2026-12-21, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_waiver_added",
+   "text": "New GENIUS Act waiver request at the OCC: Fidelity Digital Assets, National Association (received 2026-12-28, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_waiver_added",
+   "text": "New GENIUS Act waiver request at the OCC: MoonPay USA LLC (received 2026-12-23, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_waiver_added",
+   "text": "New GENIUS Act waiver request at the OCC: Paxos Trust Company, NA (received 2026-12-22, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "issuer_waiver_added",
+   "text": "New GENIUS Act waiver request at the OCC: SoFi Stablecoins LLC (received 2026-12-22, pending).",
+   "link": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "corrected_on": null,
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "federal_register",
+   "text": "New in the Federal Register (Rule, Treasury Department): GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers. Effective 2026-12-30.",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+   "corrected_on": null,
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-30T21:03:40Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  }
+ ],
+ "trust_banks": [
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25173",
+   "name": "ADP Trust Company, National Association",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25370",
+   "name": "Alvarez & Marsal Trust Company, National Association",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25243",
+   "name": "Anchorage Digital Bank National Association",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23250",
+   "name": "Associated Trust Company, National Association",
+   "city": "Milwaukee",
+   "state": "WI",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23869",
+   "name": "Bessemer Trust Company of California, NA",
+   "city": "San Francisco",
+   "state": "CA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24547",
+   "name": "Bessemer Trust Company of Delaware, NA",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25287",
+   "name": "Bessemer Trust Company of Nevada, NA",
+   "city": "Las Vegas",
+   "state": "NV",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25366",
+   "name": "BitGo Bank & Trust, National Association",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "22121",
+   "name": "BlackRock Institutional Trust Company, NA",
+   "city": "San Francisco",
+   "state": "CA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25363",
+   "name": "Boston Trust Walden National Association",
+   "city": "Boston",
+   "state": "MA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24944",
+   "name": "Brown Brothers Harriman Trust Co of Delaware, NA",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24429",
+   "name": "Brown Brothers Harriman Trust Company, NA",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24936",
+   "name": "Canandaigua National Trust Company of Florida",
+   "city": "Sarasota",
+   "state": "FL",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24310",
+   "name": "Cetera Trust Company, National Association",
+   "city": "St. Paul",
+   "state": "MN",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25215",
+   "name": "Chilton Trust Company, National Association",
+   "city": "Palm Beach",
+   "state": "FL",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24106",
+   "name": "CIBC National Trust Company",
+   "city": "Atlanta",
+   "state": "GA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "18410",
+   "name": "Citicorp Trust Delaware, National Association",
+   "city": "New Castle",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25390",
+   "name": "Coinbase National Trust Company",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23148",
+   "name": "Computershare Trust Company, National Association",
+   "city": "Canton",
+   "state": "MA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25237",
+   "name": "Dayforce National Trust Bank",
+   "city": "Minneapolis",
+   "state": "MN",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "18608",
+   "name": "Deutsche Bank National Trust Company",
+   "city": "Los Angeles",
+   "state": "CA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24452",
+   "name": "Deutsche Bank Trust Company, National Association",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24907",
+   "name": "Evercore Trust Company, National Association",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25398",
+   "name": "Fidelity Digital Assets, National Association",
+   "city": "Boston",
+   "state": "MA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24120",
+   "name": "First Community Trust, National Association",
+   "city": "Dubuque",
+   "state": "IA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "21882",
+   "name": "First Financial Trust, National Association",
+   "city": "Wakefield",
+   "state": "MA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25361",
+   "name": "First National Digital Currency Bank, NA",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24475",
+   "name": "First National Trust Company",
+   "city": "Hermitage",
+   "state": "PA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25332",
+   "name": "Greenleaf Trust National Association",
+   "city": "Kalamazoo",
+   "state": "MI",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25255",
+   "name": "Hightower Trust Company, National Association",
+   "city": "Houston",
+   "state": "TX",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25275",
+   "name": "Inspire Trust Company, National Association",
+   "city": "Reno",
+   "state": "NV",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25304",
+   "name": "IRACE Digital Bank, National Association",
+   "city": "Austin",
+   "state": "TX",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25051",
+   "name": "Key National Trust Company of Delaware",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24338",
+   "name": "Legacy Trust Company, National Association",
+   "city": "Houston",
+   "state": "TX",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25145",
+   "name": "National Advisors Trust Company",
+   "city": "Leawood",
+   "state": "KS",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24961",
+   "name": "Neuberger Berman Trust Company National Association",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24966",
+   "name": "Neuberger Berman Trust Company of Delaware NA",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23421",
+   "name": "New Covenant Trust Company, National Association",
+   "city": "Jeffersonville",
+   "state": "IN",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25351",
+   "name": "OneSource Virtual Trust Bank, National Association",
+   "city": "Dallas",
+   "state": "TX",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25379",
+   "name": "Paxos Trust Company, National Association",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25289",
+   "name": "Paycom National Trust Bank",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25258",
+   "name": "Plante Moran Trust, National Association",
+   "city": "Southfield",
+   "state": "MI",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24771",
+   "name": "Raymond James Trust, National Association",
+   "city": "St. Petersburg",
+   "state": "FL",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25364",
+   "name": "Ripple National Trust Bank",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24920",
+   "name": "Rockefeller Trust Company, National Association",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24010",
+   "name": "Security National Trust Co.",
+   "city": "Wheeling",
+   "state": "WV",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "18045",
+   "name": "State Street Bank and Trust Company NA",
+   "city": "New York",
+   "state": "NY",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24955",
+   "name": "Stifel Trust Company Delaware, National Association",
+   "city": "Greenville",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24627",
+   "name": "Stifel Trust Company, National Association",
+   "city": "St Louis",
+   "state": "MO",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24350",
+   "name": "Synovus Trust Company, National Association",
+   "city": "Columbus",
+   "state": "GA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24526",
+   "name": "The Bank of New York Mellon Trust Company, NA",
+   "city": "Los Angeles",
+   "state": "CA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23864",
+   "name": "The Glenmede Trust Company, National Association",
+   "city": "Philadelphia",
+   "state": "PA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24173",
+   "name": "The Goldman Sachs Trust Company, NA",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25302",
+   "name": "The Preferred Legacy National Trust Bank",
+   "city": "Canton",
+   "state": "OH",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "22926",
+   "name": "The Private Trust Company, National Association",
+   "city": "Independence",
+   "state": "OH",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "22281",
+   "name": "The Trust Company of Toledo, National Association",
+   "city": "Holland",
+   "state": "OH",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25288",
+   "name": "TIAA Trust, National Association",
+   "city": "Charlotte",
+   "state": "NC",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23702",
+   "name": "Towne Trust Company, National Association",
+   "city": "Newport News",
+   "state": "VA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23412",
+   "name": "U.S. Bank Trust Company, National Association",
+   "city": "Portland",
+   "state": "OR",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24090",
+   "name": "U.S. Bank Trust National Association",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23604",
+   "name": "U.S. Bank Trust National Association SD",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "22874",
+   "name": "UMB Bank & Trust, National Association",
+   "city": "St. Louis",
+   "state": "MO",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "24121",
+   "name": "Vanguard National Trust Company, National Association",
+   "city": "Malvern",
+   "state": "PA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "17202",
+   "name": "Wellington Trust Company, National Association",
+   "city": "Boston",
+   "state": "MA",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23201",
+   "name": "Wells Fargo Delaware Trust Company, NA",
+   "city": "Wilmington",
+   "state": "DE",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "2597",
+   "name": "Wells Fargo Trust Company, National Association",
+   "city": "Ogden",
+   "state": "UT",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "25281",
+   "name": "Western Alliance Trust Company, National Association",
+   "city": "Phoenix",
+   "state": "AZ",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23918",
+   "name": "Wheaton College Trust Company, National Association",
+   "city": "Wheaton",
+   "state": "IL",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  },
+  {
+   "list_as_of": "2026-11-30",
+   "charter_no": "23690",
+   "name": "Wintrust Private Trust Company, National Association",
+   "city": "Lake Forest",
+   "state": "IL",
+   "on_the_list_now": "yes",
+   "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+   "source_retrieved_at": "2026-12-31T11:20:04Z",
+   "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+  }
+ ],
+ "rules": [
+  {
+   "publication_date": "2026-12-30",
+   "type": "Rule",
+   "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+   "effective_on": "2026-12-30",
+   "comments_close_on": null,
+   "citation": "91 FR 88050",
+   "document_number": "2026-26548",
+   "agencies": "Treasury Department",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-12-14",
+   "type": "Notice",
+   "title": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "effective_on": null,
+   "comments_close_on": "2027-01-13",
+   "citation": "91 FR 82453",
+   "document_number": "2026-25362",
+   "agencies": "Federal Deposit Insurance Corporation",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-12-14",
+   "type": "Rule",
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "effective_on": "2027-01-18",
+   "comments_close_on": null,
+   "citation": "91 FR 82356",
+   "document_number": "2026-25361",
+   "agencies": "Federal Deposit Insurance Corporation",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-12-09",
+   "type": "Notice",
+   "title": "Privacy Act of 1974; System of Records",
+   "effective_on": "2027-01-08",
+   "comments_close_on": "2027-01-08",
+   "citation": "91 FR 80495",
+   "document_number": "2026-24947",
+   "agencies": "National Credit Union Administration",
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-10-23",
+   "type": "Rule",
+   "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "effective_on": "2027-01-18",
+   "comments_close_on": null,
+   "citation": "91 FR 67000",
+   "document_number": "2026-21706",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-10-23",
+   "type": "Notice",
+   "title": "Agency Information Collection Activities: Proposed Information Collection; Submission for OMB Review; Reporting Forms and Instructions for Permitted Payment Stablecoin Issuers Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "effective_on": null,
+   "comments_close_on": "2026-11-23",
+   "citation": "91 FR 66916",
+   "document_number": "2026-21705",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21705/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-10-23",
+   "type": "Notice",
+   "title": "Agency Information Collection Activities: Proposed Information Collection; Submission for OMB Review; Applications for Licensing or Registration To Issue Payment Stablecoins Under the GENIUS Act",
+   "effective_on": null,
+   "comments_close_on": "2026-11-23",
+   "citation": "91 FR 66939",
+   "document_number": "2026-21704",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21704/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-10-09",
+   "type": "Notice",
+   "title": "Proposed Agency Information Collection Activities; Comment Request",
+   "effective_on": null,
+   "comments_close_on": "2026-12-08",
+   "citation": "91 FR 64699",
+   "document_number": "2026-20729",
+   "agencies": "National Credit Union Administration",
+   "link": "https://www.federalregister.gov/documents/2026/10/09/2026-20729/proposed-agency-information-collection-activities-comment-request",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-09-30",
+   "type": "Rule",
+   "title": "Forms and Procedures for Review of State Certifications by the Stablecoin Certification Review Committee",
+   "effective_on": "2026-09-30",
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 61688",
+   "document_number": "2026-19966",
+   "agencies": "Treasury Department",
+   "link": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-09-29",
+   "type": "Proposed Rule",
+   "title": "Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins",
+   "effective_on": null,
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 61346",
+   "document_number": "2026-19899",
+   "agencies": "Federal Reserve System",
+   "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-09-29",
+   "type": "Proposed Rule",
+   "title": "Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act",
+   "effective_on": null,
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 61580",
+   "document_number": "2026-19860",
+   "agencies": "Federal Reserve System",
+   "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-08-18",
+   "type": "Proposed Rule",
+   "title": "GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale",
+   "effective_on": null,
+   "comments_close_on": "2026-10-19",
+   "citation": "91 FR 53368",
+   "document_number": "2026-16796",
+   "agencies": "Treasury Department",
+   "link": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-07-27",
+   "type": "Notice",
+   "title": "Agency Information Collection Activities: Proposed Information Collection; Comment Request; Applications for Licensing or Registration To Issue Payment Stablecoins Under the GENIUS Act",
+   "effective_on": null,
+   "comments_close_on": "2026-09-25",
+   "citation": "91 FR 47032",
+   "document_number": "2026-15088",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/07/27/2026-15088/agency-information-collection-activities-proposed-information-collection-comment-request",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-07-20",
+   "type": "Notice",
+   "title": "Reporting Forms and Instructions Associated With Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "effective_on": null,
+   "comments_close_on": "2026-09-18",
+   "citation": "91 FR 45274",
+   "document_number": "2026-14589",
+   "agencies": "Federal Deposit Insurance Corporation",
+   "link": "https://www.federalregister.gov/documents/2026/07/20/2026-14589/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-06-24",
+   "type": "Proposed Rule",
+   "title": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism and Sanctions Compliance Risk Management",
+   "effective_on": null,
+   "comments_close_on": "2026-07-24",
+   "citation": "91 FR 37840",
+   "document_number": "2026-12692",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12692/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism-and",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-06-22",
+   "type": "Proposed Rule",
+   "title": "Permitted Payment Stablecoin Issuer Customer Identification Program",
+   "effective_on": null,
+   "comments_close_on": "2026-08-21",
+   "citation": "91 FR 37234",
+   "document_number": "2026-12460",
+   "agencies": "Treasury Department; Financial Crimes Enforcement Network",
+   "link": "https://www.federalregister.gov/documents/2026/06/22/2026-12460/permitted-payment-stablecoin-issuer-customer-identification-program",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-06-12",
+   "type": "Notice",
+   "title": "Agency Information Collection Activities: Proposed Information Collection; Reporting Forms and Instructions for Permitted Payment Stablecoin Issuers Subject to the Jurisdiction of the Office of the Comptroller of the Currency; Comment Request",
+   "effective_on": null,
+   "comments_close_on": "2026-08-11",
+   "citation": "91 FR 35795",
+   "document_number": "2026-11856",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/06/12/2026-11856/agency-information-collection-activities-proposed-information-collection-reporting-forms-and",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-06-05",
+   "type": "Proposed Rule",
+   "title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "effective_on": null,
+   "comments_close_on": "2026-08-04",
+   "citation": "91 FR 34171",
+   "document_number": "2026-11342",
+   "agencies": "Federal Deposit Insurance Corporation",
+   "link": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-05-18",
+   "type": "Proposed Rule",
+   "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the National Credit Union Administration",
+   "effective_on": null,
+   "comments_close_on": "2026-07-17",
+   "citation": "91 FR 28956",
+   "document_number": "2026-09915",
+   "agencies": "National Credit Union Administration",
+   "link": "https://www.federalregister.gov/documents/2026/05/18/2026-09915/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-04-10",
+   "type": "Proposed Rule",
+   "title": "GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "effective_on": null,
+   "comments_close_on": "2026-06-09",
+   "citation": "91 FR 18534",
+   "document_number": "2026-06974",
+   "agencies": "Federal Deposit Insurance Corporation",
+   "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-04-10",
+   "type": "Proposed Rule",
+   "title": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism Program and Sanctions Compliance Program Requirements",
+   "effective_on": null,
+   "comments_close_on": "2026-06-09",
+   "citation": "91 FR 18582",
+   "document_number": "2026-06963",
+   "agencies": "Treasury Department; Foreign Assets Control Office; Financial Crimes Enforcement Network",
+   "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06963/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-04-03",
+   "type": "Proposed Rule",
+   "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework",
+   "effective_on": null,
+   "comments_close_on": "2026-06-02",
+   "citation": "91 FR 16844",
+   "document_number": "2026-06489",
+   "agencies": "Treasury Department",
+   "link": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-03-02",
+   "type": "Proposed Rule",
+   "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "effective_on": null,
+   "comments_close_on": "2026-05-01",
+   "citation": "91 FR 10202",
+   "document_number": "2026-04089",
+   "agencies": "Treasury Department; Comptroller of the Currency",
+   "link": "https://www.federalregister.gov/documents/2026/03/02/2026-04089/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2026-02-12",
+   "type": "Proposed Rule",
+   "title": "Investments in and Licensing of Permitted Payment Stablecoins Issuers",
+   "effective_on": null,
+   "comments_close_on": "2026-04-13",
+   "citation": "91 FR 6531",
+   "document_number": "2026-02868",
+   "agencies": "National Credit Union Administration",
+   "link": "https://www.federalregister.gov/documents/2026/02/12/2026-02868/investments-in-and-licensing-of-permitted-payment-stablecoins-issuers",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2025-12-19",
+   "type": "Proposed Rule",
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions",
+   "effective_on": null,
+   "comments_close_on": "2026-02-17",
+   "citation": "90 FR 59409",
+   "document_number": "2025-23510",
+   "agencies": "Federal Deposit Insurance Corporation",
+   "link": "https://www.federalregister.gov/documents/2025/12/19/2025-23510/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2025-09-19",
+   "type": "Proposed Rule",
+   "title": "GENIUS Act Implementation",
+   "effective_on": null,
+   "comments_close_on": "2025-10-20",
+   "citation": "90 FR 45159",
+   "document_number": "2025-18226",
+   "agencies": "Treasury Department",
+   "link": "https://www.federalregister.gov/documents/2025/09/19/2025-18226/genius-act-implementation",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  },
+  {
+   "publication_date": "2025-08-18",
+   "type": "Notice",
+   "title": "Request for Comment on Innovative Methods To Detect Illicit Activity Involving Digital Assets",
+   "effective_on": null,
+   "comments_close_on": "2025-10-17",
+   "citation": "90 FR 40148",
+   "document_number": "2025-15697",
+   "agencies": "Treasury Department",
+   "link": "https://www.federalregister.gov/documents/2025/08/18/2025-15697/request-for-comment-on-innovative-methods-to-detect-illicit-activity-involving-digital-assets",
+   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+   "source_retrieved_at": "2026-12-31T11:20:03Z",
+   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  }
+ ],
+ "supply_now": [
+  {
+   "date": "2026-12-31",
+   "symbol": "USDC",
+   "chain": "ethereum",
+   "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   "supply": 46986900687.85828,
+   "block": 26749922,
+   "read_at": "2026-12-31T11:20:04Z",
+   "method": "eth_call totalSupply()",
+   "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "USDC",
+   "chain": "solana",
+   "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "supply": 7819258427.445522,
+   "block": 488174778,
+   "read_at": "2026-12-31T11:20:04Z",
+   "method": "getTokenSupply",
+   "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "PYUSD",
+   "chain": "ethereum",
+   "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+   "supply": 1545063606.527731,
+   "block": 26749922,
+   "read_at": "2026-12-31T11:20:05Z",
+   "method": "eth_call totalSupply()",
+   "address_source": "https://github.com/paxosglobal/pyusd-contract"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "USDP",
+   "chain": "ethereum",
+   "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+   "supply": 19119143.111728236,
+   "block": 26749922,
+   "read_at": "2026-12-31T11:20:05Z",
+   "method": "eth_call totalSupply()",
+   "address_source": "https://github.com/paxosglobal/usdp-contracts"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "USDP",
+   "chain": "solana",
+   "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+   "supply": 1162972.744202,
+   "block": 488174780,
+   "read_at": "2026-12-31T11:20:05Z",
+   "method": "getTokenSupply",
+   "address_source": "https://github.com/paxosglobal/usdp-contracts"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "USDG",
+   "chain": "ethereum",
+   "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+   "supply": 474281132.398129,
+   "block": 26749922,
+   "read_at": "2026-12-31T11:20:05Z",
+   "method": "eth_call totalSupply()",
+   "address_source": "https://github.com/paxosglobal/usdg-contract"
+  }
+ ],
+ "coins": [
+  {
+   "symbol": "USDC",
+   "name": "USD Coin",
+   "company": "Circle Internet Financial, LLC",
+   "company_source": {
+    "by": "the OCC's decision letter on First National Digital Currency Bank",
+    "dated": "2025-12-12",
+    "page": 2,
+    "read_on": "2026-12-27",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf",
+    "quote": "Today, USDC is issued by Circle Internet Financial, LLC"
+   },
+   "reserve_reports": {
+    "issuer_page": "https://www.circle.com/transparency",
+    "shown_since": "2026-12-30"
+   },
+   "look_for": [
+    "Circle",
+    "First National Digital Currency Bank"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf",
+     "about": "First National Digital Currency Bank",
+     "dated": "2025-12-12",
+     "page": 2,
+     "quote": "Circle Group plans to transition the responsibility for issuing USDC to the New York limited purpose trust company."
+    },
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf",
+     "about": "First National Digital Currency Bank",
+     "dated": "2025-12-12",
+     "page": 4,
+     "quote": "the Bank will not issue stablecoins"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25361",
+       "name": "First National Digital Currency Bank, NA",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "USDC",
+     "chain": "ethereum",
+     "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+     "supply": 46986900687.85828,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:04Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+    },
+    {
+     "date": "2026-12-31",
+     "symbol": "USDC",
+     "chain": "solana",
+     "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "supply": 7819258427.445522,
+     "block": 488174778,
+     "read_at": "2026-12-31T11:20:04Z",
+     "method": "getTokenSupply",
+     "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+    }
+   ],
+   "reserve_report": {
+    "symbol": "USDC",
+    "report_date": "2026-11-30",
+    "tokens_outstanding": 68019310326.0,
+    "reserve_assets_usd": 68097666030.0,
+    "page_tokens": 2,
+    "page_reserves": 2,
+    "report_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20November%2026.pdf",
+    "report_sha256": "d8bd33e9f23c1ec576170fd639fe612752f741df9334dae75c82f40de21f96d3",
+    "read_at": "2026-12-23T11:20:04Z"
+   }
+  },
+  {
+   "symbol": "USDT",
+   "name": "Tether",
+   "company": "Tether International, S.A. de C.V.",
+   "company_source": {
+    "by": "Tether's terms of service, which define “Tether” as this company",
+    "dated": "2026-02-26",
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://tether.to/en/legal/"
+   },
+   "look_for": [
+    "Tether"
+   ],
+   "letters": [],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": false,
+     "rows": []
+    }
+   ],
+   "supply": [],
+   "reserve_report": null
+  },
+  {
+   "symbol": "PYUSD",
+   "name": "PayPal USD",
+   "company": "Paxos",
+   "company_note": "The source names Paxos, a group of several companies, not the exact one. Check which company each record below names.",
+   "company_source": {
+    "by": "Paxos's public code repository for the coin",
+    "dated": null,
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://github.com/paxosglobal/pyusd-contract",
+    "copy": "https://raw.githubusercontent.com/paxosglobal/pyusd-contract/master/README.md",
+    "quote": "Paxos-issued USD-collateralized ERC20 stablecoin"
+   },
+   "look_for": [
+    "Paxos",
+    "PayPal"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf",
+     "about": "Paxos Trust Company",
+     "dated": "2025-12-12",
+     "page": 2,
+     "quote": "Proposed operations of the Bank include activities that PTC currently conducts, including custody of crypto-assets, fiat currency, securities, and commodities on a fiduciary basis; U.S. dollar-backed stablecoin issuance"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC payment stablecoin applications",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": "License",
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC GENIUS Act waiver requests",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": null,
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25379",
+       "name": "Paxos Trust Company, National Association",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "PYUSD",
+     "chain": "ethereum",
+     "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+     "supply": 1545063606.527731,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://github.com/paxosglobal/pyusd-contract"
+    }
+   ],
+   "reserve_report": null
+  },
+  {
+   "symbol": "USDP",
+   "name": "Pax Dollar",
+   "company": "Paxos",
+   "company_note": "The source names Paxos, a group of several companies, not the exact one. Check which company each record below names.",
+   "company_source": {
+    "by": "Paxos's public code repository for the coin",
+    "dated": null,
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://github.com/paxosglobal/usdp-contracts",
+    "copy": "https://raw.githubusercontent.com/paxosglobal/usdp-contracts/master/README.md",
+    "quote": "Paxos-issued USD-collateralized ERC20 stablecoin"
+   },
+   "look_for": [
+    "Paxos"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf",
+     "about": "Paxos Trust Company",
+     "dated": "2025-12-12",
+     "page": 2,
+     "quote": "Proposed operations of the Bank include activities that PTC currently conducts, including custody of crypto-assets, fiat currency, securities, and commodities on a fiduciary basis; U.S. dollar-backed stablecoin issuance"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC payment stablecoin applications",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": "License",
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC GENIUS Act waiver requests",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": null,
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25379",
+       "name": "Paxos Trust Company, National Association",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "USDP",
+     "chain": "ethereum",
+     "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+     "supply": 19119143.111728236,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://github.com/paxosglobal/usdp-contracts"
+    },
+    {
+     "date": "2026-12-31",
+     "symbol": "USDP",
+     "chain": "solana",
+     "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+     "supply": 1162972.744202,
+     "block": 488174780,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "getTokenSupply",
+     "address_source": "https://github.com/paxosglobal/usdp-contracts"
+    }
+   ],
+   "reserve_report": null
+  },
+  {
+   "symbol": "USDG",
+   "name": "Global Dollar",
+   "company": "Paxos",
+   "company_note": "The source names Paxos, a group of several companies, not the exact one. Check which company each record below names.",
+   "company_source": {
+    "by": "Paxos's public code repository for its coins",
+    "dated": null,
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://github.com/paxosglobal/paxos-token-contracts",
+    "copy": "https://raw.githubusercontent.com/paxosglobal/paxos-token-contracts/master/README.md",
+    "quote": "This repo covers Paxos-issued USD-backed stablecoins (USDP, USDG, PYUSD)"
+   },
+   "look_for": [
+    "Paxos"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf",
+     "about": "Paxos Trust Company",
+     "dated": "2025-12-12",
+     "page": 8,
+     "quote": "The Bank must obtain a written determination of no objection from the OCC before the Bank offers, markets, issues, or otherwise makes available Global Dollar (USDG) within the “Multi-Jurisdictional Stablecoin Issuance Platform” (or any substantially similar product)."
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC payment stablecoin applications",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": "License",
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC GENIUS Act waiver requests",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": null,
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25379",
+       "name": "Paxos Trust Company, National Association",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "USDG",
+     "chain": "ethereum",
+     "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+     "supply": 474281132.398129,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://github.com/paxosglobal/usdg-contract"
+    }
+   ],
+   "reserve_report": null
+  },
+  {
+   "symbol": "RLUSD",
+   "name": "Ripple USD",
+   "company": "Standard Custody & Trust Company, LLC",
+   "company_source": {
+    "by": "the OCC's decision letter on Ripple National Trust Bank",
+    "dated": "2025-12-12",
+    "page": 2,
+    "read_on": "2026-12-27",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125b.pdf",
+    "quote": "RLUSD is issued by a Ripple subsidiary, Standard Custody & Trust Company, LLC (SCTC)"
+   },
+   "look_for": [
+    "Ripple",
+    "Standard Custody"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125b.pdf",
+     "about": "Ripple National Trust Bank",
+     "dated": "2025-12-12",
+     "page": 4,
+     "quote": "the Bank does not currently plan to issue stablecoins"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25364",
+       "name": "Ripple National Trust Bank",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [],
+   "reserve_report": null
+  },
+  {
+   "symbol": "USAT",
+   "name": "USA₮",
+   "company": "Anchorage Digital Bank, N.A.",
+   "company_source": {
+    "by": "Anchorage Digital's page of policies for the coin",
+    "dated": "2026-08-21",
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://www.anchorage.com/usat-policies-disclosures",
+    "quote": "issued by Anchorage Digital Bank, N.A."
+   },
+   "look_for": [
+    "Anchorage Digital"
+   ],
+   "letters": [],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25243",
+       "name": "Anchorage Digital Bank National Association",
+       "city": "Sioux Falls",
+       "state": "SD",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [],
+   "reserve_report": null
+  }
+ ],
+ "coins_not_confirmed": [
+  {
+   "symbol": "USD1",
+   "name": "World Liberty Financial USD"
+  },
+  {
+   "symbol": "FDUSD",
+   "name": "First Digital USD"
+  },
+  {
+   "symbol": "TUSD",
+   "name": "TrueUSD"
+  },
+  {
+   "symbol": "GUSD",
+   "name": "Gemini Dollar"
+  },
+  {
+   "symbol": "SoFiUSD",
+   "name": "SoFi USD"
+  },
+  {
+   "symbol": "USDW",
+   "name": "WisdomTree Dollar"
+  }
+ ],
+ "dates": [
+  {
+   "date": "2025-10-17",
+   "what": "Comments close: Request for Comment on Innovative Methods To Detect Illicit Activity Involving Digital Assets",
+   "set_by": "Notice, Treasury Department, 90 FR 40148",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2025/08/18/2025-15697/request-for-comment-on-innovative-methods-to-detect-illicit-activity-involving-digital-assets",
+   "document_dated": "2025-08-18"
+  },
+  {
+   "date": "2025-10-20",
+   "what": "Comments close: GENIUS Act Implementation",
+   "set_by": "Proposed Rule, Treasury Department, 90 FR 45159",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2025/09/19/2025-18226/genius-act-implementation",
+   "document_dated": "2025-09-19"
+  },
+  {
+   "date": "2026-02-17",
+   "what": "Comments close: Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions",
+   "set_by": "Proposed Rule, Federal Deposit Insurance Corporation, 90 FR 59409",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2025/12/19/2025-23510/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "document_dated": "2025-12-19"
+  },
+  {
+   "date": "2026-04-13",
+   "what": "Comments close: Investments in and Licensing of Permitted Payment Stablecoins Issuers",
+   "set_by": "Proposed Rule, National Credit Union Administration, 91 FR 6531",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/02/12/2026-02868/investments-in-and-licensing-of-permitted-payment-stablecoins-issuers",
+   "document_dated": "2026-02-12"
+  },
+  {
+   "date": "2026-05-01",
+   "what": "Comments close: Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "set_by": "Proposed Rule, Treasury Department; Comptroller of the Currency, 91 FR 10202",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/03/02/2026-04089/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "document_dated": "2026-03-02"
+  },
+  {
+   "date": "2026-06-02",
+   "what": "Comments close: GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework",
+   "set_by": "Proposed Rule, Treasury Department, 91 FR 16844",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+   "document_dated": "2026-04-03"
+  },
+  {
+   "date": "2026-06-09",
+   "what": "Comments close: GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "set_by": "Proposed Rule, Federal Deposit Insurance Corporation, 91 FR 18534",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and",
+   "document_dated": "2026-04-10"
+  },
+  {
+   "date": "2026-06-09",
+   "what": "Comments close: Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism Program and Sanctions Compliance Program Requirements",
+   "set_by": "Proposed Rule, Treasury Department; Foreign Assets Control Office; Financial Crimes Enforcement Network, 91 FR 18582",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06963/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism",
+   "document_dated": "2026-04-10"
+  },
+  {
+   "date": "2026-07-17",
+   "what": "Comments close: Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the National Credit Union Administration",
+   "set_by": "Proposed Rule, National Credit Union Administration, 91 FR 28956",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/05/18/2026-09915/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "document_dated": "2026-05-18"
+  },
+  {
+   "date": "2026-07-24",
+   "what": "Comments close: Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism and Sanctions Compliance Risk Management",
+   "set_by": "Proposed Rule, Treasury Department; Comptroller of the Currency, 91 FR 37840",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12692/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism-and",
+   "document_dated": "2026-06-24"
+  },
+  {
+   "date": "2026-08-04",
+   "what": "Comments close: Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "set_by": "Proposed Rule, Federal Deposit Insurance Corporation, 91 FR 34171",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
+   "document_dated": "2026-06-05"
+  },
+  {
+   "date": "2026-08-11",
+   "what": "Comments close: Agency Information Collection Activities: Proposed Information Collection; Reporting Forms and Instructions for Permitted Payment Stablecoin Issuers Subject to the Jurisdiction of the Office of the Comptroller of the Currency; Comment Request",
+   "set_by": "Notice, Treasury Department; Comptroller of the Currency, 91 FR 35795",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/06/12/2026-11856/agency-information-collection-activities-proposed-information-collection-reporting-forms-and",
+   "document_dated": "2026-06-12"
+  },
+  {
+   "date": "2026-08-21",
+   "what": "Comments close: Permitted Payment Stablecoin Issuer Customer Identification Program",
+   "set_by": "Proposed Rule, Treasury Department; Financial Crimes Enforcement Network, 91 FR 37234",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/06/22/2026-12460/permitted-payment-stablecoin-issuer-customer-identification-program",
+   "document_dated": "2026-06-22"
+  },
+  {
+   "date": "2026-09-18",
+   "what": "Comments close: Reporting Forms and Instructions Associated With Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "set_by": "Notice, Federal Deposit Insurance Corporation, 91 FR 45274",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/07/20/2026-14589/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "document_dated": "2026-07-20"
+  },
+  {
+   "date": "2026-09-25",
+   "what": "Comments close: Agency Information Collection Activities: Proposed Information Collection; Comment Request; Applications for Licensing or Registration To Issue Payment Stablecoins Under the GENIUS Act",
+   "set_by": "Notice, Treasury Department; Comptroller of the Currency, 91 FR 47032",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/07/27/2026-15088/agency-information-collection-activities-proposed-information-collection-comment-request",
+   "document_dated": "2026-07-27"
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Takes effect: Forms and Procedures for Review of State Certifications by the Stablecoin Certification Review Committee",
+   "set_by": "Rule, Treasury Department, 91 FR 61688",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review",
+   "document_dated": "2026-09-30"
+  },
+  {
+   "date": "2026-10-19",
+   "what": "Comments close: GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale",
+   "set_by": "Proposed Rule, Treasury Department, 91 FR 53368",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale",
+   "document_dated": "2026-08-18"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Comments close: Agency Information Collection Activities: Proposed Information Collection; Submission for OMB Review; Applications for Licensing or Registration To Issue Payment Stablecoins Under the GENIUS Act",
+   "set_by": "Notice, Treasury Department; Comptroller of the Currency, 91 FR 66939",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21704/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
+   "document_dated": "2026-10-23"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Comments close: Agency Information Collection Activities: Proposed Information Collection; Submission for OMB Review; Reporting Forms and Instructions for Permitted Payment Stablecoin Issuers Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "set_by": "Notice, Treasury Department; Comptroller of the Currency, 91 FR 66916",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21705/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
+   "document_dated": "2026-10-23"
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Comments close: Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins",
+   "set_by": "Proposed Rule, Federal Reserve System, 91 FR 61346",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
+   "document_dated": "2026-09-29"
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Comments close: Forms and Procedures for Review of State Certifications by the Stablecoin Certification Review Committee",
+   "set_by": "Rule, Treasury Department, 91 FR 61688",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review",
+   "document_dated": "2026-09-30"
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Comments close: Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act",
+   "set_by": "Proposed Rule, Federal Reserve System, 91 FR 61580",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
+   "document_dated": "2026-09-29"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Comments close: Proposed Agency Information Collection Activities; Comment Request",
+   "set_by": "Notice, National Credit Union Administration, 91 FR 64699",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/10/09/2026-20729/proposed-agency-information-collection-activities-comment-request",
+   "document_dated": "2026-10-09"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Takes effect: GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+   "set_by": "Rule, Treasury Department, 91 FR 88050",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+   "document_dated": "2026-12-30"
+  },
+  {
+   "date": "2027-01-08",
+   "what": "Comments close: Privacy Act of 1974; System of Records",
+   "set_by": "Notice, National Credit Union Administration, 91 FR 80495",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
+   "document_dated": "2026-12-09"
+  },
+  {
+   "date": "2027-01-08",
+   "what": "Takes effect: Privacy Act of 1974; System of Records",
+   "set_by": "Notice, National Credit Union Administration, 91 FR 80495",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
+   "document_dated": "2026-12-09"
+  },
+  {
+   "date": "2027-01-13",
+   "what": "Comments close: Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "set_by": "Notice, Federal Deposit Insurance Corporation, 91 FR 82453",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "document_dated": "2026-12-14"
+  },
+  {
+   "date": "2027-01-18",
+   "what": "The GENIUS Act takes effect: 18 months after it was signed on July 18, 2025.",
+   "set_by": "GENIUS Act, section 20",
+   "quote": "This Act, and the amendments made by this Act, shall take effect on the earlier of (1) the date that is 18 months after the date of enactment of this Act; or (2) the date that is 120 days after the date on which the primary Federal payment stablecoin regulators issue any final regulations implementing this Act.",
+   "link": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+   "document_dated": "2025-07-18"
+  },
+  {
+   "date": "2027-01-18",
+   "what": "Takes effect: Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "set_by": "Rule, Federal Deposit Insurance Corporation, 91 FR 82356",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "document_dated": "2026-12-14"
+  },
+  {
+   "date": "2027-01-18",
+   "what": "Takes effect: Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "set_by": "Rule, Treasury Department; Comptroller of the Currency, 91 FR 67000",
+   "quote": null,
+   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "document_dated": "2026-10-23"
+  },
+  {
+   "date": "2028-01-18",
+   "what": "The latest day a waiver can run to, for an issuer whose application was pending on January 18, 2027.",
+   "set_by": "GENIUS Act, section 5(f)",
+   "quote": "The primary Federal payment stablecoin regulators may waive the application of the requirements of this Act for a period not to exceed 12 months beginning on the effective date of this Act",
+   "link": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+   "document_dated": "2025-07-18"
+  },
+  {
+   "date": "2028-07-18",
+   "what": "Three years after the law was signed. From this day a platform may offer or sell a payment stablecoin to a person in the United States only if a permitted issuer issued it. The law names exceptions.",
+   "set_by": "GENIUS Act, section 3(b)(1)",
+   "quote": "beginning on the date that is 3 years after the date of enactment of this Act, it shall be unlawful for a digital asset service provider to offer or sell a payment stablecoin to a person in the United States, unless the payment stablecoin is issued by a permitted payment stablecoin issuer.",
+   "link": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+   "document_dated": "2025-07-18"
+  }
+ ],
+ "checks": [
+  {
+   "date": "2026-12-30",
+   "checked_at": "2026-12-30T20:34:48Z",
+   "files_read": 54,
+   "result": "nothing found",
+   "lines_found": 0,
+   "limits": "",
+   "list_sha256": "253239748b233953df9d907cfa36a7baa65b6e2fca1373424505e55250e4a427"
+  },
+  {
+   "date": "2026-12-30",
+   "checked_at": "2026-12-30T23:42:57Z",
+   "files_read": 54,
+   "result": "nothing found",
+   "lines_found": 0,
+   "limits": "",
+   "list_sha256": "bc214ea310f62e56094336cc2c6a0a4fb4eff2b3096a897173d68eca42a4cd0c"
+  },
+  {
+   "date": "2026-12-30",
+   "checked_at": "2026-12-31T02:32:53Z",
+   "files_read": 59,
+   "result": "nothing found",
+   "lines_found": 0,
+   "limits": "",
+   "list_sha256": "ee2cd79ec0f68e80e2e39decb2eefe15246d1221d6e1fc5e9a7312046070ee1b"
+  },
+  {
+   "date": "2026-12-31",
+   "checked_at": "2026-12-31T11:20:06Z",
+   "files_read": 59,
+   "result": "nothing found",
+   "lines_found": 0,
+   "limits": "",
+   "list_sha256": "ee2cd79ec0f68e80e2e39decb2eefe15246d1221d6e1fc5e9a7312046070ee1b"
+  }
+ ]
+}

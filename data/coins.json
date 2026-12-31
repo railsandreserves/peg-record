@@ -1,0 +1,631 @@
+{
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "Source: Peg Record, https://railsandreserves.github.io/peg-record/, CC BY 4.0"
+ },
+ "as_of": "2026-12-31",
+ "limits": "“Not found” is not “not permitted”. It means only that the name was not on these OCC lists when they were read. Other federal regulators, the states, national banks that are not trust banks, and the law's separate route for foreign issuers are not read here. Stablecoins are not backed, guaranteed or insured by the US government, and a row here does not say otherwise.",
+ "coins": [
+  {
+   "symbol": "USDC",
+   "name": "USD Coin",
+   "company": "Circle Internet Financial, LLC",
+   "company_source": {
+    "by": "the OCC's decision letter on First National Digital Currency Bank",
+    "dated": "2025-12-12",
+    "page": 2,
+    "read_on": "2026-12-27",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf",
+    "quote": "Today, USDC is issued by Circle Internet Financial, LLC"
+   },
+   "reserve_reports": {
+    "issuer_page": "https://www.circle.com/transparency",
+    "shown_since": "2026-12-30"
+   },
+   "look_for": [
+    "Circle",
+    "First National Digital Currency Bank"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf",
+     "about": "First National Digital Currency Bank",
+     "dated": "2025-12-12",
+     "page": 2,
+     "quote": "Circle Group plans to transition the responsibility for issuing USDC to the New York limited purpose trust company."
+    },
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125a.pdf",
+     "about": "First National Digital Currency Bank",
+     "dated": "2025-12-12",
+     "page": 4,
+     "quote": "the Bank will not issue stablecoins"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25361",
+       "name": "First National Digital Currency Bank, NA",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "USDC",
+     "chain": "ethereum",
+     "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+     "supply": 46986900687.85828,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:04Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+    },
+    {
+     "date": "2026-12-31",
+     "symbol": "USDC",
+     "chain": "solana",
+     "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "supply": 7819258427.445522,
+     "block": 488174778,
+     "read_at": "2026-12-31T11:20:04Z",
+     "method": "getTokenSupply",
+     "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+    }
+   ],
+   "reserve_report": {
+    "symbol": "USDC",
+    "report_date": "2026-11-30",
+    "tokens_outstanding": 68019310326.0,
+    "reserve_assets_usd": 68097666030.0,
+    "page_tokens": 2,
+    "page_reserves": 2,
+    "report_url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20November%2026.pdf",
+    "report_sha256": "d8bd33e9f23c1ec576170fd639fe612752f741df9334dae75c82f40de21f96d3",
+    "read_at": "2026-12-23T11:20:04Z"
+   }
+  },
+  {
+   "symbol": "USDT",
+   "name": "Tether",
+   "company": "Tether International, S.A. de C.V.",
+   "company_source": {
+    "by": "Tether's terms of service, which define “Tether” as this company",
+    "dated": "2026-02-26",
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://tether.to/en/legal/"
+   },
+   "look_for": [
+    "Tether"
+   ],
+   "letters": [],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": false,
+     "rows": []
+    }
+   ],
+   "supply": [],
+   "reserve_report": null
+  },
+  {
+   "symbol": "PYUSD",
+   "name": "PayPal USD",
+   "company": "Paxos",
+   "company_note": "The source names Paxos, a group of several companies, not the exact one. Check which company each record below names.",
+   "company_source": {
+    "by": "Paxos's public code repository for the coin",
+    "dated": null,
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://github.com/paxosglobal/pyusd-contract",
+    "copy": "https://raw.githubusercontent.com/paxosglobal/pyusd-contract/master/README.md",
+    "quote": "Paxos-issued USD-collateralized ERC20 stablecoin"
+   },
+   "look_for": [
+    "Paxos",
+    "PayPal"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf",
+     "about": "Paxos Trust Company",
+     "dated": "2025-12-12",
+     "page": 2,
+     "quote": "Proposed operations of the Bank include activities that PTC currently conducts, including custody of crypto-assets, fiat currency, securities, and commodities on a fiduciary basis; U.S. dollar-backed stablecoin issuance"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC payment stablecoin applications",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": "License",
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC GENIUS Act waiver requests",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": null,
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25379",
+       "name": "Paxos Trust Company, National Association",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "PYUSD",
+     "chain": "ethereum",
+     "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+     "supply": 1545063606.527731,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://github.com/paxosglobal/pyusd-contract"
+    }
+   ],
+   "reserve_report": null
+  },
+  {
+   "symbol": "USDP",
+   "name": "Pax Dollar",
+   "company": "Paxos",
+   "company_note": "The source names Paxos, a group of several companies, not the exact one. Check which company each record below names.",
+   "company_source": {
+    "by": "Paxos's public code repository for the coin",
+    "dated": null,
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://github.com/paxosglobal/usdp-contracts",
+    "copy": "https://raw.githubusercontent.com/paxosglobal/usdp-contracts/master/README.md",
+    "quote": "Paxos-issued USD-collateralized ERC20 stablecoin"
+   },
+   "look_for": [
+    "Paxos"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf",
+     "about": "Paxos Trust Company",
+     "dated": "2025-12-12",
+     "page": 2,
+     "quote": "Proposed operations of the Bank include activities that PTC currently conducts, including custody of crypto-assets, fiat currency, securities, and commodities on a fiduciary basis; U.S. dollar-backed stablecoin issuance"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC payment stablecoin applications",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": "License",
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC GENIUS Act waiver requests",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": null,
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25379",
+       "name": "Paxos Trust Company, National Association",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "USDP",
+     "chain": "ethereum",
+     "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+     "supply": 19119143.111728236,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://github.com/paxosglobal/usdp-contracts"
+    },
+    {
+     "date": "2026-12-31",
+     "symbol": "USDP",
+     "chain": "solana",
+     "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+     "supply": 1162972.744202,
+     "block": 488174780,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "getTokenSupply",
+     "address_source": "https://github.com/paxosglobal/usdp-contracts"
+    }
+   ],
+   "reserve_report": null
+  },
+  {
+   "symbol": "USDG",
+   "name": "Global Dollar",
+   "company": "Paxos",
+   "company_note": "The source names Paxos, a group of several companies, not the exact one. Check which company each record below names.",
+   "company_source": {
+    "by": "Paxos's public code repository for its coins",
+    "dated": null,
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://github.com/paxosglobal/paxos-token-contracts",
+    "copy": "https://raw.githubusercontent.com/paxosglobal/paxos-token-contracts/master/README.md",
+    "quote": "This repo covers Paxos-issued USD-backed stablecoins (USDP, USDG, PYUSD)"
+   },
+   "look_for": [
+    "Paxos"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125e.pdf",
+     "about": "Paxos Trust Company",
+     "dated": "2025-12-12",
+     "page": 8,
+     "quote": "The Bank must obtain a written determination of no objection from the OCC before the Bank offers, markets, issues, or otherwise makes available Global Dollar (USDG) within the “Multi-Jurisdictional Stablecoin Issuance Platform” (or any substantially similar product)."
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC payment stablecoin applications",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": "License",
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": true,
+     "rows": [
+      {
+       "table": "OCC GENIUS Act waiver requests",
+       "applicant": "Paxos Trust Company, NA",
+       "date_received": "2026-12-22",
+       "type": null,
+       "status": "Pending",
+       "first_seen_on": "2026-12-30",
+       "last_seen_on": "2026-12-31",
+       "on_the_table_now": "yes",
+       "left_the_table_on": null,
+       "application_pdf": null,
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
+       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
+      }
+     ]
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25379",
+       "name": "Paxos Trust Company, National Association",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [
+    {
+     "date": "2026-12-31",
+     "symbol": "USDG",
+     "chain": "ethereum",
+     "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+     "supply": 474281132.398129,
+     "block": 26749922,
+     "read_at": "2026-12-31T11:20:05Z",
+     "method": "eth_call totalSupply()",
+     "address_source": "https://github.com/paxosglobal/usdg-contract"
+    }
+   ],
+   "reserve_report": null
+  },
+  {
+   "symbol": "RLUSD",
+   "name": "Ripple USD",
+   "company": "Standard Custody & Trust Company, LLC",
+   "company_source": {
+    "by": "the OCC's decision letter on Ripple National Trust Bank",
+    "dated": "2025-12-12",
+    "page": 2,
+    "read_on": "2026-12-27",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125b.pdf",
+    "quote": "RLUSD is issued by a Ripple subsidiary, Standard Custody & Trust Company, LLC (SCTC)"
+   },
+   "look_for": [
+    "Ripple",
+    "Standard Custody"
+   ],
+   "letters": [
+    {
+     "url": "https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-125b.pdf",
+     "about": "Ripple National Trust Bank",
+     "dated": "2025-12-12",
+     "page": 4,
+     "quote": "the Bank does not currently plan to issue stablecoins"
+    }
+   ],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25364",
+       "name": "Ripple National Trust Bank",
+       "city": "New York",
+       "state": "NY",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [],
+   "reserve_report": null
+  },
+  {
+   "symbol": "USAT",
+   "name": "USA₮",
+   "company": "Anchorage Digital Bank, N.A.",
+   "company_source": {
+    "by": "Anchorage Digital's page of policies for the coin",
+    "dated": "2026-08-21",
+    "page": null,
+    "read_on": "2026-12-27",
+    "url": "https://www.anchorage.com/usat-policies-disclosures",
+    "quote": "issued by Anchorage Digital Bank, N.A."
+   },
+   "look_for": [
+    "Anchorage Digital"
+   ],
+   "letters": [],
+   "records": [
+    {
+     "list": "OCC payment stablecoin applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC GENIUS Act waiver requests",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC pending digital-asset licensing applications",
+     "found": false,
+     "rows": []
+    },
+    {
+     "list": "OCC active national trust banks",
+     "found": true,
+     "rows": [
+      {
+       "list_as_of": "2026-11-30",
+       "charter_no": "25243",
+       "name": "Anchorage Digital Bank National Association",
+       "city": "Sioux Falls",
+       "state": "SD",
+       "on_the_list_now": "yes",
+       "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
+       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
+      }
+     ]
+    }
+   ],
+   "supply": [],
+   "reserve_report": null
+  }
+ ],
+ "coins_not_confirmed": [
+  {
+   "symbol": "USD1",
+   "name": "World Liberty Financial USD"
+  },
+  {
+   "symbol": "FDUSD",
+   "name": "First Digital USD"
+  },
+  {
+   "symbol": "TUSD",
+   "name": "TrueUSD"
+  },
+  {
+   "symbol": "GUSD",
+   "name": "Gemini Dollar"
+  },
+  {
+   "symbol": "SoFiUSD",
+   "name": "SoFi USD"
+  },
+  {
+   "symbol": "USDW",
+   "name": "WisdomTree Dollar"
+  }
+ ]
+}

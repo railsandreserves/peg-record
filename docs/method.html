@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method · Peg Record</title><meta name="description" content="Who has applied to the OCC to issue a dollar stablecoin, and every change of status, with its date and source."><style>
+@font-face{font-family:Archivo;src:url(assets/archivo/archivo-latin.woff2) format("woff2");font-weight:400 900;font-stretch:75% 125%;font-display:swap}
+:root{color-scheme:light dark;--bg:#fff;--ink:#0b0b0b;--mut:#5c5c5c;--line:#d4d4d2;--red:#e4002b;--field:#0b0b0b;--soft:#f3f3f1;--acc:var(--ink);--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0e;--ink:#f4f4f2;--mut:#a3a3a0;--line:#333;--red:#ff3b52;--field:#1c1c1c;--soft:#1a1a1a}}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:none;margin:0;padding-inline:max(5vw,16px)}
+header.top{border-bottom:8px solid var(--ink)}
+header.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;align-items:baseline;padding-block:14px}
+.brand{font-weight:650;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{text-decoration:none;font-weight:500;white-space:nowrap}nav a:hover{text-decoration:underline}nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:6px}
+.indep{font-size:14px;padding:7px 0;color:var(--mut);border-bottom:1px solid var(--line)}.indep b{color:var(--ink);font-weight:600}
+h1,h2{font-stretch:112%;font-weight:800;line-height:1.05;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,54px);margin:clamp(28px,4vw,52px) 0 10px}h2{font-size:clamp(23px,2.4vw,31px);margin:clamp(34px,4vw,54px) 0 12px}h3{font-size:19px;font-weight:700;margin:22px 0 6px}
+p{margin:8px 0;max-width:68ch}.lead{font-size:1.1rem;color:var(--mut)}
+.card{border-top:3px solid var(--ink);padding:16px 0;margin:14px 0}
+.scroll{overflow-x:auto;border-top:3px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{padding:11px 16px 11px 0;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;font-weight:500;color:var(--mut);white-space:nowrap}.scroll th{background:var(--bg);position:sticky;top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:14px;padding:1px 9px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.tag.warn{border:2px solid var(--ink);color:var(--ink);font-weight:600}
+.src{font-size:14px;color:var(--mut)}
+code,.mono{font-family:var(--mono);font-size:.84em;overflow-wrap:anywhere}
+dl{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:10px 28px;margin:0}dt{color:var(--mut)}dd{margin:0;font-weight:500}dd .src{font-weight:400}
+@media (max-width:640px){dl{grid-template-columns:1fr;gap:2px}dt{margin-top:12px}}
+main ul{padding-left:20px;max-width:68ch}li{margin:5px 0}
+footer{margin-top:clamp(40px,6vw,80px);padding-block:26px 60px;border-top:8px solid var(--ink);font-size:15px}
+svg text{fill:var(--mut);font-size:11px}
+
+.full main{max-width:none;padding:0;margin:0}.full section{padding-inline:max(5vw,16px)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,64px)}
+.full h1{font-size:clamp(34px,5.6vw,64px);max-width:17ch;margin:0}.full h2{font-size:clamp(29px,4vw,46px);line-height:1.03;max-width:20ch;margin:0}
+.full p{margin:14px 0 0;max-width:58ch}.full .lead{color:var(--ink)}
+.big{font-stretch:112%;font-weight:800;letter-spacing:-.05em;line-height:.8;font-variant-numeric:tabular-nums}
+#top{padding-block:clamp(28px,5vw,60px) clamp(36px,6vw,80px)}#top .row{align-items:end}
+#top .big{font-size:clamp(150px,29vw,400px);color:var(--red);margin-left:-.05em}#top .cap{font-weight:600;margin-top:20px}
+.s{border-top:3px solid var(--ink);padding-block:clamp(30px,5vw,72px)}
+.plain{margin-top:8px;font-size:clamp(16px,1.7vw,20px)}.plain td{font-weight:600;padding:13px 12px 13px 0}.plain th{padding:13px 12px 13px 0}.plain td.t{font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.plain td small{display:block;font-weight:500;font-size:14px;color:var(--mut)}.p{color:var(--red)}
+#story{padding:0;border-top:3px solid var(--ink)}#story .grid2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;padding:clamp(18px,3vw,40px) 0 26px max(5vw,16px);display:flex;flex-direction:column}
+.stage .big{font-size:clamp(84px,13.5vw,196px);margin-left:-.05em}.stage .when{font-weight:600;margin:14px 0 6px}.stage svg{flex:1;width:100%;min-height:0;overflow:visible}.stage svg text{font-size:13px}
+.steps{padding:0 max(5vw,16px) 0 clamp(20px,4vw,56px)}.step{min-height:88vh;display:flex;flex-direction:column;justify-content:center;opacity:.4;transition:opacity .25s}.step.on{opacity:1}
+.step h3{font-size:clamp(24px,2.6vw,34px);line-height:1.1;font-weight:750;letter-spacing:-.015em;margin:0}
+.black{background:var(--field);color:#f4f4f2;border:0}.trail{list-style:none;margin:0;padding:0;max-width:none}
+.trail li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 20px;padding:16px 0;margin:0;border-top:1px solid #444}.trail b{font-weight:500;color:#b5b5b1}.trail span{font-weight:600;overflow-wrap:anywhere}.black a{color:inherit}
+.trail mark{background:#ff3b52;color:#0b0b0b;padding:1px 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.fix{margin-top:34px;padding-top:20px;border-top:3px solid var(--red);max-width:70ch}
+.ed{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:6px 28px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}.ed h3{margin:0;font-size:clamp(21px,2.2vw,28px);letter-spacing:-.01em;line-height:1.15}.full .ed p{margin:0}
+@media(max-width:760px){.row,#story .grid2,.ed{grid-template-columns:minmax(0,1fr)}.stage{height:56svh;z-index:1;background:var(--bg);padding:14px 16px 10px;border-bottom:3px solid var(--ink)}.stage .big{font-size:78px}.steps{padding-inline:16px}.step{min-height:62vh;opacity:1}.trail li{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.step{transition:none}}
+
+.draft{background:var(--ink);color:var(--bg);font-size:14px;padding:7px 0;font-weight:600}
+#now{padding-block:clamp(28px,5vw,64px)}#now h1{max-width:14ch}
+.ask{margin-block:28px;padding-top:18px;border-top:3px solid var(--red);max-width:58ch}.ask b{display:block;font-size:clamp(19px,2vw,24px);line-height:1.2;letter-spacing:-.01em}
+.mail{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.mail input{flex:1 1 230px;font:inherit;padding:11px 12px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink)}
+button{font:inherit;font-weight:700;padding:11px 20px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;border-radius:0}button:hover{background:var(--red);border-color:var(--red);color:#fff}
+input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+fieldset{border:0;padding:0;margin:28px 0 0}legend{padding:0;font-weight:600}.coins{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px;margin-top:12px}
+.coin{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center;border:2px solid var(--line);padding:11px 12px;cursor:pointer}.coin:has(:checked){border-color:var(--ink);background:var(--soft)}.coin input{width:19px;height:19px;accent-color:var(--red);grid-row:span 2}
+.coin b{line-height:1.2}.coin small{color:var(--mut);line-height:1.25}
+.js .res{display:none}.js .res.on{display:block}.res{border-top:3px solid var(--ink);margin-top:34px;padding-top:16px}.res h3{margin:0 0 6px;font-size:clamp(23px,2.6vw,32px);letter-spacing:-.015em}.res h3 span{color:var(--mut);font-weight:500}
+.res dl{display:block;margin:0}.res dt{color:var(--mut);font-size:15px}.res dd{margin:0}.line{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:3px 28px;padding:12px 0;border-top:1px solid var(--line)}.line b{font-weight:650}
+.res q{quotes:"“" "”"}.mean{border-left:6px solid var(--red);padding:2px 0 2px 16px;margin-top:24px!important}.tail{margin-top:34px}.js .tail{display:none}.js .tail.on{display:block}
+.links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-weight:600}
+pre{background:var(--soft);padding:14px 16px;overflow-x:auto;font:14px/1.5 var(--mono)}
+.ed p{margin:0 0 6px}.ed q{quotes:"“" "”"}.gone{color:var(--mut)}
+@media(max-width:760px){.line{grid-template-columns:minmax(0,1fr)}}
+</style><link rel='alternate' type='application/atom+xml' title='Peg Record: changes' href='feed.xml'><link rel='license' href='https://creativecommons.org/licenses/by/4.0/'></head><body>
+<div class="indep"><div class="wrap">Independent publication. <b>Not a government record, not a rating, not advice.</b> Always check the linked source.</div></div>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Peg Record</a><nav><a href='index.html'>Record</a><a href='lists.html'>Lists</a><a href='reserves.html'>Reserves</a><a href='changes.html'>Changes</a><a href='dates.html'>Dates</a><a href='data.html'>Data</a><a href='method.html' aria-current="page">Method</a><a href='limits.html'>Limits</a></nav></div></header>
+<main class="wrap"><h1>Method</h1><p class='lead'>How every row is produced, and what it does not tell you.</p>
+<h2>Sources</h2><ul><li><b>OCC</b>: the GENIUS Act page with its tables of applications and waiver requests, the table of pending digital-asset licensing applications, the list of active national trust banks, and the decision letters quoted in the coin check.</li>
+<li><b>Federal Register</b>: documents that mention payment stablecoins, through its public API.</li><li><b>Blockchains</b>: supply read directly from public nodes. The contract addresses come from documentation or code the issuer publishes.</li><li><b>Issuers' reports</b>: for USDC, the reserve reports the issuer publishes on its own site. A figure is shown as the report states it, with the link. The report itself is not copied here.</li></ul>
+<p>Pages are read once a night, without logging in, obeying each site's robots.txt. A copy of each is kept with its fingerprint (SHA-256) and the time.</p>
+<h2>Dates</h2><p>“First seen here” is the first night a row was in a copy we hold. Our copies start on December 6, 2026, so a row with that date may be older. “Received” is the OCC's own date. The tables of issuer applications and waivers were read later from the copies stored on December 19, 2026 to December 26, 2026, so the change log can carry a later date than “first seen here”.</p>
+<h2>What waits for a person</h2><p>An approval, a refusal, an official list or a row leaving a table is held until a person has compared it with the source. Until then the row says it is being checked.</p>
+<h2>When a source cannot be read</h2><p>The page says so and nothing is concluded from it. The next good reading is compared with the last good one, so a change made in between is still recorded, with the date it was noticed.</p>
+<h2>The coin check</h2><p>For each coin, a source names the company. The page that names the company was read on December 27, 2026, not every night. That company's name, and the names of related companies the same sources give, are looked for as whole words on the OCC's lists. A match by name is not proof that it is the same company: read the row. “Not found” is not “not permitted”. It means only that the name was not on these OCC lists when they were read. Other federal regulators, the states, national banks that are not trust banks, and the law&#x27;s separate route for foreign issuers are not read here. Stablecoins are not backed, guaranteed or insured by the US government, and a row here does not say otherwise.</p>
+<p>A coin whose issuer no source we could read names is shown as not confirmed, and nothing is looked up for it.</p>
+<p>“Stablecoin” here is a token meant to be worth one dollar. The word does not say that a token meets the law's definition of a payment stablecoin.</p>
+<h2>What is not here</h2><p>The reserve reports of every other issuer, and the lists of states and of other federal regulators.</p>
+<h2 id='corrections'>Corrections</h2><p>If a row differs from its source, tell us. It is checked and corrected, and both the mistake and the correction stay in the change log. To report a mistake, open an issue at <a href='https://github.com/railsandreserves/peg-record/issues'>https://github.com/railsandreserves/peg-record/issues</a>.</p>
+<h2>Independence</h2><p>No issuer pays to be listed, and listing cannot be bought. Nothing here is a rating or a recommendation.</p></main>
+<footer class="wrap"><p><b>An independent publication.</b> Not a government record, not a rating, not legal or investment advice.</p><p>An independent project run by one person. To report a mistake, open an issue at <a href='https://github.com/railsandreserves/peg-record/issues'>https://github.com/railsandreserves/peg-record/issues</a>. Facts are taken from public documents and each links to its source. Found a mistake? See <a href="method.html#corrections">corrections</a>. <a href='data.html#use'>Free to reuse if you name Peg Record</a>. <a href='limits.html'>What this record does not do</a>. No company named here has endorsed this record; names and marks belong to their owners.</p></footer>
+</body></html>
