@@ -4,7 +4,7 @@
   "url": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "Source: Peg Record, https://railsandreserves.github.io/peg-record/, CC BY 4.0"
  },
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "limits": "“Not found” is not “not permitted”. It means only that the name was not on these OCC lists when they were read. Other federal regulators, the states, national banks that are not trust banks, and the law's separate route for foreign issuers are not read here. Stablecoins are not backed, guaranteed or insured by the US government, and a row here does not say otherwise.",
  "coins": [
   {
@@ -71,7 +71,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_retrieved_at": "2027-01-01T11:20:03Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -79,24 +79,24 @@
    ],
    "supply": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "symbol": "USDC",
      "chain": "ethereum",
      "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
-     "supply": 46986900687.85828,
-     "block": 26749922,
-     "read_at": "2026-12-31T11:20:04Z",
+     "supply": 46585138097.837135,
+     "block": 26757069,
+     "read_at": "2027-01-01T11:20:04Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
     },
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "symbol": "USDC",
      "chain": "solana",
      "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-     "supply": 7819258427.445522,
-     "block": 488174778,
-     "read_at": "2026-12-31T11:20:04Z",
+     "supply": 8039772224.52248,
+     "block": 488574266,
+     "read_at": "2027-01-01T11:20:04Z",
      "method": "getTokenSupply",
      "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
     }
@@ -192,12 +192,12 @@
        "type": "License",
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2026-12-31",
+       "last_seen_on": "2027-01-01",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_retrieved_at": "2027-01-01T11:20:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -213,12 +213,12 @@
        "type": null,
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2026-12-31",
+       "last_seen_on": "2027-01-01",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_retrieved_at": "2027-01-01T11:20:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -240,7 +240,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_retrieved_at": "2027-01-01T11:20:03Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -248,13 +248,13 @@
    ],
    "supply": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "symbol": "PYUSD",
      "chain": "ethereum",
      "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
-     "supply": 1545063606.527731,
-     "block": 26749922,
-     "read_at": "2026-12-31T11:20:05Z",
+     "supply": 1536022599.765486,
+     "block": 26757069,
+     "read_at": "2027-01-01T11:20:04Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://github.com/paxosglobal/pyusd-contract"
     }
@@ -299,12 +299,12 @@
        "type": "License",
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2026-12-31",
+       "last_seen_on": "2027-01-01",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_retrieved_at": "2027-01-01T11:20:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -320,12 +320,12 @@
        "type": null,
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2026-12-31",
+       "last_seen_on": "2027-01-01",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_retrieved_at": "2027-01-01T11:20:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -347,7 +347,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_retrieved_at": "2027-01-01T11:20:03Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -355,24 +355,24 @@
    ],
    "supply": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "symbol": "USDP",
      "chain": "ethereum",
      "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
      "supply": 19119143.111728236,
-     "block": 26749922,
-     "read_at": "2026-12-31T11:20:05Z",
+     "block": 26757069,
+     "read_at": "2027-01-01T11:20:04Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://github.com/paxosglobal/usdp-contracts"
     },
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "symbol": "USDP",
      "chain": "solana",
      "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
      "supply": 1162972.744202,
-     "block": 488174780,
-     "read_at": "2026-12-31T11:20:05Z",
+     "block": 488574269,
+     "read_at": "2027-01-01T11:20:04Z",
      "method": "getTokenSupply",
      "address_source": "https://github.com/paxosglobal/usdp-contracts"
     }
@@ -417,12 +417,12 @@
        "type": "License",
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2026-12-31",
+       "last_seen_on": "2027-01-01",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_retrieved_at": "2027-01-01T11:20:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -438,12 +438,12 @@
        "type": null,
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2026-12-31",
+       "last_seen_on": "2027-01-01",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2026-12-31T11:20:03Z",
+       "source_retrieved_at": "2027-01-01T11:20:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -465,7 +465,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_retrieved_at": "2027-01-01T11:20:03Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -473,13 +473,13 @@
    ],
    "supply": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "symbol": "USDG",
      "chain": "ethereum",
      "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
-     "supply": 474281132.398129,
-     "block": 26749922,
-     "read_at": "2026-12-31T11:20:05Z",
+     "supply": 467339422.892357,
+     "block": 26757069,
+     "read_at": "2027-01-01T11:20:04Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://github.com/paxosglobal/usdg-contract"
     }
@@ -539,7 +539,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_retrieved_at": "2027-01-01T11:20:03Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -592,7 +592,7 @@
        "state": "SD",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2026-12-31T11:20:04Z",
+       "source_retrieved_at": "2027-01-01T11:20:03Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]

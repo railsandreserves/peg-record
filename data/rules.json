@@ -1,5 +1,19 @@
 [
  {
+  "publication_date": "2027-01-04",
+  "type": "Notice",
+  "title": "Privacy Act; Systems of Records",
+  "effective_on": "2027-01-04",
+  "comments_close_on": "2027-02-03",
+  "citation": "92 FR 88334",
+  "document_number": "2026-26672",
+  "agencies": "Treasury Department; Comptroller of the Currency",
+  "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
+  "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
+ },
+ {
   "publication_date": "2026-12-30",
   "type": "Rule",
   "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
@@ -10,8 +24,8 @@
   "agencies": "Treasury Department",
   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-12-14",
@@ -24,8 +38,8 @@
   "agencies": "Federal Deposit Insurance Corporation",
   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-12-14",
@@ -38,8 +52,8 @@
   "agencies": "Federal Deposit Insurance Corporation",
   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-12-09",
@@ -52,8 +66,8 @@
   "agencies": "National Credit Union Administration",
   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-10-23",
@@ -66,8 +80,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-10-23",
@@ -80,8 +94,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21705/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-10-23",
@@ -94,8 +108,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21704/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-10-09",
@@ -108,8 +122,8 @@
   "agencies": "National Credit Union Administration",
   "link": "https://www.federalregister.gov/documents/2026/10/09/2026-20729/proposed-agency-information-collection-activities-comment-request",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-09-30",
@@ -122,8 +136,8 @@
   "agencies": "Treasury Department",
   "link": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-09-29",
@@ -136,8 +150,8 @@
   "agencies": "Federal Reserve System",
   "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-09-29",
@@ -150,8 +164,8 @@
   "agencies": "Federal Reserve System",
   "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-08-18",
@@ -164,8 +178,8 @@
   "agencies": "Treasury Department",
   "link": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-07-27",
@@ -178,8 +192,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/07/27/2026-15088/agency-information-collection-activities-proposed-information-collection-comment-request",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-07-20",
@@ -192,8 +206,8 @@
   "agencies": "Federal Deposit Insurance Corporation",
   "link": "https://www.federalregister.gov/documents/2026/07/20/2026-14589/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-06-24",
@@ -206,8 +220,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12692/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism-and",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-06-22",
@@ -220,8 +234,8 @@
   "agencies": "Treasury Department; Financial Crimes Enforcement Network",
   "link": "https://www.federalregister.gov/documents/2026/06/22/2026-12460/permitted-payment-stablecoin-issuer-customer-identification-program",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-06-12",
@@ -234,8 +248,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/06/12/2026-11856/agency-information-collection-activities-proposed-information-collection-reporting-forms-and",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-06-05",
@@ -248,8 +262,8 @@
   "agencies": "Federal Deposit Insurance Corporation",
   "link": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-05-18",
@@ -262,8 +276,8 @@
   "agencies": "National Credit Union Administration",
   "link": "https://www.federalregister.gov/documents/2026/05/18/2026-09915/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-04-10",
@@ -276,8 +290,8 @@
   "agencies": "Federal Deposit Insurance Corporation",
   "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-04-10",
@@ -290,8 +304,8 @@
   "agencies": "Treasury Department; Foreign Assets Control Office; Financial Crimes Enforcement Network",
   "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06963/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-04-03",
@@ -304,8 +318,8 @@
   "agencies": "Treasury Department",
   "link": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-03-02",
@@ -318,8 +332,8 @@
   "agencies": "Treasury Department; Comptroller of the Currency",
   "link": "https://www.federalregister.gov/documents/2026/03/02/2026-04089/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2026-02-12",
@@ -332,8 +346,8 @@
   "agencies": "National Credit Union Administration",
   "link": "https://www.federalregister.gov/documents/2026/02/12/2026-02868/investments-in-and-licensing-of-permitted-payment-stablecoins-issuers",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2025-12-19",
@@ -346,8 +360,8 @@
   "agencies": "Federal Deposit Insurance Corporation",
   "link": "https://www.federalregister.gov/documents/2025/12/19/2025-23510/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2025-09-19",
@@ -360,8 +374,8 @@
   "agencies": "Treasury Department",
   "link": "https://www.federalregister.gov/documents/2025/09/19/2025-18226/genius-act-implementation",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  },
  {
   "publication_date": "2025-08-18",
@@ -374,7 +388,7 @@
   "agencies": "Treasury Department",
   "link": "https://www.federalregister.gov/documents/2025/08/18/2025-15697/request-for-comment-on-innovative-methods-to-detect-illicit-activity-involving-digital-assets",
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-  "source_retrieved_at": "2026-12-31T11:20:03Z",
-  "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  }
 ]

@@ -298,5 +298,15 @@
   "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
   "source_retrieved_at": "2026-12-30T21:03:40Z",
   "source_sha256": "2e53dcdc5aa0b5332f0fa1286730203ea93e623b95230ee48db6cc1c980c9c6a"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "federal_register",
+  "text": "New in the Federal Register (Notice, Treasury Department, Comptroller of the Currency): Privacy Act; Systems of Records. Effective 2027-01-04. Comments close 2027-02-03.",
+  "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
+  "corrected_on": null,
+  "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
+  "source_retrieved_at": "2027-01-01T11:20:03Z",
+  "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
  }
 ]

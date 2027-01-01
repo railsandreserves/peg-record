@@ -4,7 +4,7 @@ The same as pages: https://railsandreserves.github.io/peg-record/ (built from `d
 
 Who has applied to the OCC to issue a dollar stablecoin, and every change of status, with its date and source. Read every night, each row with a link, the time it was read and the fingerprint of the copy.
 
-**On December 31, 2026:** Seven have applied to the OCC. None is approved.
+**On January 1, 2027:** Seven have applied to the OCC. None is approved.
 
 | Received | Applicant | Status | First seen here |
 |---|---|---|---|
@@ -79,7 +79,7 @@ Before every update a program reads each file against this list, and one line ag
 
 ## Cite it
 
-> Peg Record, federal record of dollar stablecoin issuers, version 2026-12-31.
+> Peg Record, federal record of dollar stablecoin issuers, version 2027-01-01.
 
 `CITATION.cff` has the same for GitHub and reference managers.
 
