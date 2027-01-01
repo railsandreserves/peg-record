@@ -1,6 +1,6 @@
 # Peg Record: federal record of dollar stablecoin issuers
 
-The same as pages: https://railsandreserves.github.io/peg-record/ (built from `docs/`)
+The same as pages: https://railsandreserves.com/peg-record/ (built from `docs/`)
 
 Who has applied to the OCC to issue a dollar stablecoin, and every change of status, with its date and source. Read every night, each row with a link, the time it was read and the fingerprint of the copy.
 
@@ -30,7 +30,7 @@ An independent publication. Not a government record, not a rating, not advice. N
 | `data/rules.csv`, `data/rules.json` | Federal Register documents about payment stablecoins. |
 | `data/supply.csv`, `data/supply.json` | Token supply read from the blockchains each night, with contract and block. |
 | `data/reserve_reports.csv`, `data/reserve_reports.json` | What each reserve report read here states: tokens outstanding and reserve assets on the report's date, with the link to the issuer's file. |
-| `data/dates.csv`, `data/dates.json` | Dates the law or a Federal Register document sets: when a rule takes effect, when comments close. |
+| `data/dates.csv`, `data/dates.json` | Dates the law, a regulator's own document or a Federal Register document sets: when a rule takes effect, when a report is due, when comments close. |
 | `data/checks.csv`, `data/checks.json` | One row per check of the limits on the Limits page: when it ran, how many files it read and what it found. |
 | `data/coins.json` | For each coin: the company its source names, and what the lists show. |
 | `data/manifest.json` | SHA-256 of each file. |
@@ -90,7 +90,7 @@ The data, the feed and the pages are under CC BY 4.0: anyone may copy, share and
 To name us, copy this line:
 
 ```text
-Source: Peg Record, https://railsandreserves.github.io/peg-record/, CC BY 4.0
+Source: Peg Record, https://railsandreserves.com/peg-record/, CC BY 4.0
 ```
 
 The licence does not cover the name Peg Record: do not suggest that your work is ours or that we endorse it. Words quoted from others stay theirs, and the font has its own licence. The facts come from government records, blockchains and issuers' published reports, and nobody owns them: what is ours is the selection, the dated history and the wording.

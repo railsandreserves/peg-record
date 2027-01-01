@@ -256,6 +256,22 @@
   "document_dated": "2027-01-04"
  },
  {
+  "date": "2027-03-31",
+  "what": "The first report date of the OCC's quarterly form for stablecoin issuers, if the Office of Management and Budget approves the form.",
+  "set_by": "OCC Bulletin 2026-52",
+  "quote": "Subject to approval by the U.S. Office of Management and Budget, this information collection would take effect as of the January 25, 2027, report date for the weekly reporting form, and the March 31, 2027, report date for the quarterly reporting form.",
+  "link": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-52.html",
+  "document_dated": "2026-10-21"
+ },
+ {
+  "date": "2027-04-30",
+  "what": "30 days after the quarter that ends on March 31, 2027: the last day for an issuer permitted by the OCC to send its report on that quarter.",
+  "set_by": "OCC rule of October 23, 2026, 12 CFR 15.14(i)(1)",
+  "quote": "All permitted payment stablecoin issuers must submit to the OCC a quarterly report on the financial condition of the permitted payment stablecoin issuer, including, but not limited to, income statement, expenses, balance sheet, reserves, changes in equity, investments, capital, outstanding issuance value, and assets under custody, in a standardized format as prescribed by the OCC and within 30 days of the end of the prior quarter.",
+  "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+  "document_dated": "2026-10-23"
+ },
+ {
   "date": "2028-01-18",
   "what": "The latest day a waiver can run to, for an issuer whose application was pending on January 18, 2027.",
   "set_by": "GENIUS Act, section 5(f)",

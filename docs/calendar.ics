@@ -512,6 +512,43 @@ URL:https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ccd34fdd-6448-5896-9f35-cfdb5b847f9a
+DTSTAMP:20261021T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:The first report date of the OCC's quarterly form for stablecoin is
+ suers\, if the Office of Management and Budget approves the form.
+DESCRIPTION:“Subject to approval by the U.S. Office of Management and Bud
+ get\, this information collection would take effect as of the January 25\,
+  2027\, report date for the weekly reporting form\, and the March 31\, 202
+ 7\, report date for the quarterly reporting form.” OCC Bulletin 2026-52.
+  https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-52.html
+URL:https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-52.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad95b0b-f6c5-51d0-87a5-21ca33f2d9de
+DTSTAMP:20261023T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:30 days after the quarter that ends on March 31\, 2027: the last da
+ y for an issuer permitted by the OCC to send its report on that quarter.
+DESCRIPTION:“All permitted payment stablecoin issuers must submit to the 
+ OCC a quarterly report on the financial condition of the permitted payment
+  stablecoin issuer\, including\, but not limited to\, income statement\, e
+ xpenses\, balance sheet\, reserves\, changes in equity\, investments\, cap
+ ital\, outstanding issuance value\, and assets under custody\, in a standa
+ rdized format as prescribed by the OCC and within 30 days of the end of th
+ e prior quarter.” OCC rule of October 23\, 2026\, 12 CFR 15.14(i)(1). ht
+ tps://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing
+ -the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-f
+ or-the
+URL:https://www.federalregister.gov/documents/2026/10/23/2026-21706/impleme
+ nting-the-guiding-and-establishing-national-innovation-for-us-stablecoins-
+ act-for-the
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:60d270c6-4667-5eb8-b12b-07b1824a7aaa
 DTSTAMP:20250718T000000Z
 DTSTART;VALUE=DATE:20280118
