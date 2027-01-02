@@ -5,8 +5,8 @@ title: "Peg Record: federal record of dollar stablecoin issuers"
 abstract: "Who has applied to the OCC to issue a dollar stablecoin, and every change of status, with its date and source."
 authors:
   - name: "Peg Record"
-version: "2027-01-01"
-date-released: "2027-01-01"
+version: "2027-01-02"
+date-released: "2027-01-02"
 license: CC-BY-4.0
 url: "https://railsandreserves.com/peg-record/"
 repository: "https://github.com/railsandreserves/peg-record"

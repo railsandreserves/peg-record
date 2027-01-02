@@ -594,6 +594,28 @@
   "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
  },
  {
+  "date": "2027-01-02",
+  "symbol": "USDC",
+  "chain": "ethereum",
+  "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "supply": 46553259399.86224,
+  "block": 26764211,
+  "read_at": "2027-01-02T11:20:02Z",
+  "method": "eth_call totalSupply()",
+  "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+ },
+ {
+  "date": "2027-01-02",
+  "symbol": "USDC",
+  "chain": "solana",
+  "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "supply": 8044618680.020341,
+  "block": 488974096,
+  "read_at": "2027-01-02T11:20:03Z",
+  "method": "getTokenSupply",
+  "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+ },
+ {
   "date": "2026-12-06",
   "symbol": "PYUSD",
   "chain": "ethereum",
@@ -887,6 +909,17 @@
   "supply": 1536022599.765486,
   "block": 26757069,
   "read_at": "2027-01-01T11:20:04Z",
+  "method": "eth_call totalSupply()",
+  "address_source": "https://github.com/paxosglobal/pyusd-contract"
+ },
+ {
+  "date": "2027-01-02",
+  "symbol": "PYUSD",
+  "chain": "ethereum",
+  "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+  "supply": 1532746675.343686,
+  "block": 26764211,
+  "read_at": "2027-01-02T11:20:03Z",
   "method": "eth_call totalSupply()",
   "address_source": "https://github.com/paxosglobal/pyusd-contract"
  },
@@ -1485,6 +1518,28 @@
   "address_source": "https://github.com/paxosglobal/usdp-contracts"
  },
  {
+  "date": "2027-01-02",
+  "symbol": "USDP",
+  "chain": "ethereum",
+  "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+  "supply": 19119143.111728236,
+  "block": 26764211,
+  "read_at": "2027-01-02T11:20:03Z",
+  "method": "eth_call totalSupply()",
+  "address_source": "https://github.com/paxosglobal/usdp-contracts"
+ },
+ {
+  "date": "2027-01-02",
+  "symbol": "USDP",
+  "chain": "solana",
+  "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+  "supply": 1162972.744202,
+  "block": 488974098,
+  "read_at": "2027-01-02T11:20:03Z",
+  "method": "getTokenSupply",
+  "address_source": "https://github.com/paxosglobal/usdp-contracts"
+ },
+ {
   "date": "2026-12-06",
   "symbol": "USDG",
   "chain": "ethereum",
@@ -1635,6 +1690,17 @@
   "supply": 467339422.892357,
   "block": 26757069,
   "read_at": "2027-01-01T11:20:04Z",
+  "method": "eth_call totalSupply()",
+  "address_source": "https://github.com/paxosglobal/usdg-contract"
+ },
+ {
+  "date": "2027-01-02",
+  "symbol": "USDG",
+  "chain": "ethereum",
+  "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+  "supply": 467601523.213475,
+  "block": 26764211,
+  "read_at": "2027-01-02T11:20:03Z",
   "method": "eth_call totalSupply()",
   "address_source": "https://github.com/paxosglobal/usdg-contract"
  }

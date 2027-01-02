@@ -5,8 +5,8 @@
   "url": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "Source: Peg Record, https://railsandreserves.com/peg-record/, CC BY 4.0"
  },
- "as_of": "2027-01-01",
- "generated_at": "2027-01-01T11:20:05Z",
+ "as_of": "2027-01-02",
+ "generated_at": "2027-01-02T11:20:04Z",
  "limits": "“Not found” is not “not permitted”. It means only that the name was not on these OCC lists when they were read. Other federal regulators, the states, national banks that are not trust banks, and the law's separate route for foreign issuers are not read here. Stablecoins are not backed, guaranteed or insured by the US government, and a row here does not say otherwise.",
  "unread": [],
  "read_later": [
@@ -27,7 +27,7 @@
   "occ_statement": "The OCC is now accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act. Applications and waiver requests must be submitted electronically to the GENIUSActLicenseRegister mailbox. Please send an email to this mailbox to request a secure link to transmit sensitive information to the OCC via an encrypted email.",
   "occ_list_of_permitted_issuers": null,
   "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-  "source_retrieved_at": "2027-01-01T11:20:02Z",
+  "source_retrieved_at": "2027-01-02T10:50:02Z",
   "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
  },
  "applications": [
@@ -38,12 +38,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-17",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/robinhood-national-trust-bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -53,12 +53,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/okx-trust-bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -68,12 +68,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/moonpay-national-trust-bank-combined-cv-pa.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -83,12 +83,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -98,12 +98,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/galaxy-national-bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -113,12 +113,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/ramp-national-trust-bank-ny.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -128,12 +128,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/rain-national-trust-bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -143,12 +143,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/modern-treasury-national-trust-bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -158,12 +158,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/gurufin-national-trust-bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -173,12 +173,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/builders-bank-trust.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -188,12 +188,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/zerohash-national-trust%20bank.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -203,12 +203,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/dakota-national-trust.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -218,12 +218,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -263,12 +263,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/lorum-national-trust.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -278,12 +278,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-06",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/edx-trust.pdf",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/index-digital-assets-licensing-applications.html",
-   "source_retrieved_at": "2027-01-01T11:20:01Z",
+   "source_retrieved_at": "2027-01-02T11:20:01Z",
    "source_sha256": "9c8464563618acfab217f0f8e98661fac2f706073685823d2a8f3271fbf6ac81"
   },
   {
@@ -293,12 +293,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -308,12 +308,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -323,12 +323,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -338,12 +338,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -353,12 +353,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -368,12 +368,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-19",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -383,12 +383,12 @@
    "type": "License",
    "status": "Pending",
    "first_seen_on": "2026-12-19",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -398,12 +398,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -413,12 +413,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -428,12 +428,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -443,12 +443,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -458,12 +458,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-30",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -473,12 +473,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-19",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   },
   {
@@ -488,12 +488,12 @@
    "type": null,
    "status": "Pending",
    "first_seen_on": "2026-12-19",
-   "last_seen_on": "2027-01-01",
+   "last_seen_on": "2027-01-02",
    "on_the_table_now": "yes",
    "left_the_table_on": null,
    "application_pdf": null,
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-   "source_retrieved_at": "2027-01-01T11:20:02Z",
+   "source_retrieved_at": "2027-01-02T10:50:02Z",
    "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
   }
  ],
@@ -1183,7 +1183,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1194,7 +1194,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1205,7 +1205,7 @@
    "state": "SD",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1216,7 +1216,7 @@
    "state": "WI",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1227,7 +1227,7 @@
    "state": "CA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1238,7 +1238,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1249,7 +1249,7 @@
    "state": "NV",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1260,7 +1260,7 @@
    "state": "SD",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1271,7 +1271,7 @@
    "state": "CA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1282,7 +1282,7 @@
    "state": "MA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1293,7 +1293,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1304,7 +1304,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1315,7 +1315,7 @@
    "state": "FL",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1326,7 +1326,7 @@
    "state": "MN",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1337,7 +1337,7 @@
    "state": "FL",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1348,7 +1348,7 @@
    "state": "GA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1359,7 +1359,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1370,7 +1370,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1381,7 +1381,7 @@
    "state": "MA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1392,7 +1392,7 @@
    "state": "MN",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1403,7 +1403,7 @@
    "state": "CA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1414,7 +1414,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1425,7 +1425,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1436,7 +1436,7 @@
    "state": "MA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1447,7 +1447,7 @@
    "state": "IA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1458,7 +1458,7 @@
    "state": "MA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1469,7 +1469,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1480,7 +1480,7 @@
    "state": "PA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1491,7 +1491,7 @@
    "state": "MI",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1502,7 +1502,7 @@
    "state": "TX",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1513,7 +1513,7 @@
    "state": "NV",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1524,7 +1524,7 @@
    "state": "TX",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1535,7 +1535,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1546,7 +1546,7 @@
    "state": "TX",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1557,7 +1557,7 @@
    "state": "KS",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1568,7 +1568,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1579,7 +1579,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1590,7 +1590,7 @@
    "state": "IN",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1601,7 +1601,7 @@
    "state": "TX",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1612,7 +1612,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1623,7 +1623,7 @@
    "state": "OK",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1634,7 +1634,7 @@
    "state": "MI",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1645,7 +1645,7 @@
    "state": "FL",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1656,7 +1656,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1667,7 +1667,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1678,7 +1678,7 @@
    "state": "WV",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1689,7 +1689,7 @@
    "state": "NY",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1700,7 +1700,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1711,7 +1711,7 @@
    "state": "MO",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1722,7 +1722,7 @@
    "state": "GA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1733,7 +1733,7 @@
    "state": "CA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1744,7 +1744,7 @@
    "state": "PA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1755,7 +1755,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1766,7 +1766,7 @@
    "state": "OH",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1777,7 +1777,7 @@
    "state": "OH",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1788,7 +1788,7 @@
    "state": "OH",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1799,7 +1799,7 @@
    "state": "NC",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1810,7 +1810,7 @@
    "state": "VA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1821,7 +1821,7 @@
    "state": "OR",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1832,7 +1832,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1843,7 +1843,7 @@
    "state": "SD",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1854,7 +1854,7 @@
    "state": "MO",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1865,7 +1865,7 @@
    "state": "PA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1876,7 +1876,7 @@
    "state": "MA",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1887,7 +1887,7 @@
    "state": "DE",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1898,7 +1898,7 @@
    "state": "UT",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1909,7 +1909,7 @@
    "state": "AZ",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1920,7 +1920,7 @@
    "state": "IL",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   },
   {
@@ -1931,7 +1931,7 @@
    "state": "IL",
    "on_the_list_now": "yes",
    "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
   }
  ],
@@ -1947,7 +1947,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -1961,7 +1961,7 @@
    "agencies": "Treasury Department",
    "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -1975,7 +1975,7 @@
    "agencies": "Federal Deposit Insurance Corporation",
    "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -1989,7 +1989,7 @@
    "agencies": "Federal Deposit Insurance Corporation",
    "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2003,7 +2003,7 @@
    "agencies": "National Credit Union Administration",
    "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2017,7 +2017,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2031,7 +2031,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21705/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2045,7 +2045,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/10/23/2026-21704/agency-information-collection-activities-proposed-information-collection-submission-for-omb-review",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2059,7 +2059,7 @@
    "agencies": "National Credit Union Administration",
    "link": "https://www.federalregister.gov/documents/2026/10/09/2026-20729/proposed-agency-information-collection-activities-comment-request",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2073,7 +2073,7 @@
    "agencies": "Treasury Department",
    "link": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2087,7 +2087,7 @@
    "agencies": "Federal Reserve System",
    "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2101,7 +2101,7 @@
    "agencies": "Federal Reserve System",
    "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2115,7 +2115,7 @@
    "agencies": "Treasury Department",
    "link": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2129,7 +2129,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/07/27/2026-15088/agency-information-collection-activities-proposed-information-collection-comment-request",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2143,7 +2143,7 @@
    "agencies": "Federal Deposit Insurance Corporation",
    "link": "https://www.federalregister.gov/documents/2026/07/20/2026-14589/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2157,7 +2157,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12692/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism-and",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2171,7 +2171,7 @@
    "agencies": "Treasury Department; Financial Crimes Enforcement Network",
    "link": "https://www.federalregister.gov/documents/2026/06/22/2026-12460/permitted-payment-stablecoin-issuer-customer-identification-program",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2185,7 +2185,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/06/12/2026-11856/agency-information-collection-activities-proposed-information-collection-reporting-forms-and",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2199,7 +2199,7 @@
    "agencies": "Federal Deposit Insurance Corporation",
    "link": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2213,7 +2213,7 @@
    "agencies": "National Credit Union Administration",
    "link": "https://www.federalregister.gov/documents/2026/05/18/2026-09915/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2227,7 +2227,7 @@
    "agencies": "Federal Deposit Insurance Corporation",
    "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2241,7 +2241,7 @@
    "agencies": "Treasury Department; Foreign Assets Control Office; Financial Crimes Enforcement Network",
    "link": "https://www.federalregister.gov/documents/2026/04/10/2026-06963/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2255,7 +2255,7 @@
    "agencies": "Treasury Department",
    "link": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2269,7 +2269,7 @@
    "agencies": "Treasury Department; Comptroller of the Currency",
    "link": "https://www.federalregister.gov/documents/2026/03/02/2026-04089/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2283,7 +2283,7 @@
    "agencies": "National Credit Union Administration",
    "link": "https://www.federalregister.gov/documents/2026/02/12/2026-02868/investments-in-and-licensing-of-permitted-payment-stablecoins-issuers",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2297,7 +2297,7 @@
    "agencies": "Federal Deposit Insurance Corporation",
    "link": "https://www.federalregister.gov/documents/2025/12/19/2025-23510/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2311,7 +2311,7 @@
    "agencies": "Treasury Department",
    "link": "https://www.federalregister.gov/documents/2025/09/19/2025-18226/genius-act-implementation",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   },
   {
@@ -2325,74 +2325,74 @@
    "agencies": "Treasury Department",
    "link": "https://www.federalregister.gov/documents/2025/08/18/2025-15697/request-for-comment-on-innovative-methods-to-detect-illicit-activity-involving-digital-assets",
    "source_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22payment+stablecoin%22&order=newest&per_page=1000&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=html_url&fields%5B%5D=agencies&fields%5B%5D=citation&fields%5B%5D=docket_ids",
-   "source_retrieved_at": "2027-01-01T11:20:03Z",
+   "source_retrieved_at": "2027-01-02T11:20:02Z",
    "source_sha256": "7cb79a309d157f67e9c3e97723a182e06b5727f6f461e2934b602041798e5b26"
   }
  ],
  "supply_now": [
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "symbol": "USDC",
    "chain": "ethereum",
    "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
-   "supply": 46585138097.837135,
-   "block": 26757069,
-   "read_at": "2027-01-01T11:20:04Z",
+   "supply": 46553259399.86224,
+   "block": 26764211,
+   "read_at": "2027-01-02T11:20:02Z",
    "method": "eth_call totalSupply()",
    "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "symbol": "USDC",
    "chain": "solana",
    "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-   "supply": 8039772224.52248,
-   "block": 488574266,
-   "read_at": "2027-01-01T11:20:04Z",
+   "supply": 8044618680.020341,
+   "block": 488974096,
+   "read_at": "2027-01-02T11:20:03Z",
    "method": "getTokenSupply",
    "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "symbol": "PYUSD",
    "chain": "ethereum",
    "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
-   "supply": 1536022599.765486,
-   "block": 26757069,
-   "read_at": "2027-01-01T11:20:04Z",
+   "supply": 1532746675.343686,
+   "block": 26764211,
+   "read_at": "2027-01-02T11:20:03Z",
    "method": "eth_call totalSupply()",
    "address_source": "https://github.com/paxosglobal/pyusd-contract"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "symbol": "USDP",
    "chain": "ethereum",
    "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
    "supply": 19119143.111728236,
-   "block": 26757069,
-   "read_at": "2027-01-01T11:20:04Z",
+   "block": 26764211,
+   "read_at": "2027-01-02T11:20:03Z",
    "method": "eth_call totalSupply()",
    "address_source": "https://github.com/paxosglobal/usdp-contracts"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "symbol": "USDP",
    "chain": "solana",
    "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
    "supply": 1162972.744202,
-   "block": 488574269,
-   "read_at": "2027-01-01T11:20:04Z",
+   "block": 488974098,
+   "read_at": "2027-01-02T11:20:03Z",
    "method": "getTokenSupply",
    "address_source": "https://github.com/paxosglobal/usdp-contracts"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "symbol": "USDG",
    "chain": "ethereum",
    "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
-   "supply": 467339422.892357,
-   "block": 26757069,
-   "read_at": "2027-01-01T11:20:04Z",
+   "supply": 467601523.213475,
+   "block": 26764211,
+   "read_at": "2027-01-02T11:20:03Z",
    "method": "eth_call totalSupply()",
    "address_source": "https://github.com/paxosglobal/usdg-contract"
   }
@@ -2462,7 +2462,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2027-01-01T11:20:03Z",
+       "source_retrieved_at": "2027-01-02T11:20:02Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -2470,24 +2470,24 @@
    ],
    "supply": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "symbol": "USDC",
      "chain": "ethereum",
      "contract": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
-     "supply": 46585138097.837135,
-     "block": 26757069,
-     "read_at": "2027-01-01T11:20:04Z",
+     "supply": 46553259399.86224,
+     "block": 26764211,
+     "read_at": "2027-01-02T11:20:02Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "symbol": "USDC",
      "chain": "solana",
      "contract": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-     "supply": 8039772224.52248,
-     "block": 488574266,
-     "read_at": "2027-01-01T11:20:04Z",
+     "supply": 8044618680.020341,
+     "block": 488974096,
+     "read_at": "2027-01-02T11:20:03Z",
      "method": "getTokenSupply",
      "address_source": "https://developers.circle.com/stablecoins/usdc-contract-addresses"
     }
@@ -2583,12 +2583,12 @@
        "type": "License",
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2027-01-01",
+       "last_seen_on": "2027-01-02",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2027-01-01T11:20:02Z",
+       "source_retrieved_at": "2027-01-02T10:50:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -2604,12 +2604,12 @@
        "type": null,
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2027-01-01",
+       "last_seen_on": "2027-01-02",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2027-01-01T11:20:02Z",
+       "source_retrieved_at": "2027-01-02T10:50:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -2631,7 +2631,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2027-01-01T11:20:03Z",
+       "source_retrieved_at": "2027-01-02T11:20:02Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -2639,13 +2639,13 @@
    ],
    "supply": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "symbol": "PYUSD",
      "chain": "ethereum",
      "contract": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
-     "supply": 1536022599.765486,
-     "block": 26757069,
-     "read_at": "2027-01-01T11:20:04Z",
+     "supply": 1532746675.343686,
+     "block": 26764211,
+     "read_at": "2027-01-02T11:20:03Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://github.com/paxosglobal/pyusd-contract"
     }
@@ -2690,12 +2690,12 @@
        "type": "License",
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2027-01-01",
+       "last_seen_on": "2027-01-02",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2027-01-01T11:20:02Z",
+       "source_retrieved_at": "2027-01-02T10:50:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -2711,12 +2711,12 @@
        "type": null,
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2027-01-01",
+       "last_seen_on": "2027-01-02",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2027-01-01T11:20:02Z",
+       "source_retrieved_at": "2027-01-02T10:50:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -2738,7 +2738,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2027-01-01T11:20:03Z",
+       "source_retrieved_at": "2027-01-02T11:20:02Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -2746,24 +2746,24 @@
    ],
    "supply": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "symbol": "USDP",
      "chain": "ethereum",
      "contract": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
      "supply": 19119143.111728236,
-     "block": 26757069,
-     "read_at": "2027-01-01T11:20:04Z",
+     "block": 26764211,
+     "read_at": "2027-01-02T11:20:03Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://github.com/paxosglobal/usdp-contracts"
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "symbol": "USDP",
      "chain": "solana",
      "contract": "HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
      "supply": 1162972.744202,
-     "block": 488574269,
-     "read_at": "2027-01-01T11:20:04Z",
+     "block": 488974098,
+     "read_at": "2027-01-02T11:20:03Z",
      "method": "getTokenSupply",
      "address_source": "https://github.com/paxosglobal/usdp-contracts"
     }
@@ -2808,12 +2808,12 @@
        "type": "License",
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2027-01-01",
+       "last_seen_on": "2027-01-02",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2027-01-01T11:20:02Z",
+       "source_retrieved_at": "2027-01-02T10:50:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -2829,12 +2829,12 @@
        "type": null,
        "status": "Pending",
        "first_seen_on": "2026-12-30",
-       "last_seen_on": "2027-01-01",
+       "last_seen_on": "2027-01-02",
        "on_the_table_now": "yes",
        "left_the_table_on": null,
        "application_pdf": null,
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html",
-       "source_retrieved_at": "2027-01-01T11:20:02Z",
+       "source_retrieved_at": "2027-01-02T10:50:02Z",
        "source_sha256": "aaf504c04f5279ab3adbdc2fdb72ac88d75f091f83be14fa3f5e7f001ed39af4"
       }
      ]
@@ -2856,7 +2856,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2027-01-01T11:20:03Z",
+       "source_retrieved_at": "2027-01-02T11:20:02Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -2864,13 +2864,13 @@
    ],
    "supply": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "symbol": "USDG",
      "chain": "ethereum",
      "contract": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
-     "supply": 467339422.892357,
-     "block": 26757069,
-     "read_at": "2027-01-01T11:20:04Z",
+     "supply": 467601523.213475,
+     "block": 26764211,
+     "read_at": "2027-01-02T11:20:03Z",
      "method": "eth_call totalSupply()",
      "address_source": "https://github.com/paxosglobal/usdg-contract"
     }
@@ -2930,7 +2930,7 @@
        "state": "NY",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2027-01-01T11:20:03Z",
+       "source_retrieved_at": "2027-01-02T11:20:02Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -2983,7 +2983,7 @@
        "state": "SD",
        "on_the_list_now": "yes",
        "source_url": "https://www.occ.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.xlsx",
-       "source_retrieved_at": "2027-01-01T11:20:03Z",
+       "source_retrieved_at": "2027-01-02T11:20:02Z",
        "source_sha256": "964c4c5b93fd637df61bcd74ebd9348107c84ed85497ca916a196fe937d39413"
       }
      ]
@@ -3367,6 +3367,15 @@
   {
    "date": "2027-01-01",
    "checked_at": "2027-01-02T03:05:48Z",
+   "files_read": 63,
+   "result": "nothing found",
+   "lines_found": 0,
+   "limits": "",
+   "list_sha256": "ee2cd79ec0f68e80e2e39decb2eefe15246d1221d6e1fc5e9a7312046070ee1b"
+  },
+  {
+   "date": "2027-01-02",
+   "checked_at": "2027-01-02T11:20:04Z",
    "files_read": 63,
    "result": "nothing found",
    "lines_found": 0,
