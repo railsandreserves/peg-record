@@ -97,4 +97,4 @@ The licence does not cover the name Peg Record: do not suggest that your work is
 
 ## Corrections
 
-To report a mistake, open an issue at https://github.com/railsandreserves/peg-record/issues.
+To report a mistake or suggest a source, open an issue at https://github.com/railsandreserves/peg-record/issues/new/choose.

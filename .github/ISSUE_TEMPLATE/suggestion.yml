@@ -1,0 +1,29 @@
+name: A source or a date we miss
+description: A page we should read, or a date that belongs in the calendar
+title: "Suggestion: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public, and so is what you write here. Leave out names, email addresses and anything private.
+        We read a page by program only where its owner allows that. Dates come from a law, an agency or another public body.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - A source
+        - A date
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Its link
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?

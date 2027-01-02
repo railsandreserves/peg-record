@@ -1,0 +1,32 @@
+name: A mistake
+description: Something in the record, the news or the calendar differs from its source
+title: "Mistake: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public, and so is what you write here. Leave out names, email addresses and anything private.
+        We compare each report with the source before anything changes. A mistake in the record stays in the change log, next to its correction.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is it?
+      options:
+        - Peg Record
+        - News from US agencies
+        - The calendar
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: The row or the line, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: A link that shows it
+      description: Best is the page of the agency itself.
